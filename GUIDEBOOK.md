@@ -8,7 +8,7 @@
   <em>“Where Innovation Meets Web Technology”</em>
 </p>
 
-[![Status Pendaftaran](https://img.shields.io/badge/Pendaftaran-20_--_30_November_2026-2563eb?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/5QWPv4pqVaXKXz3i7)
+[![Status Pendaftaran](https://img.shields.io/badge/Pendaftaran-Diperpanjang_hingga_25_Desember_2026-2563eb?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/5QWPv4pqVaXKXz3i7)
 [![Biaya Registrasi](https://img.shields.io/badge/Biaya-Rp50.000_%2F_Tim-059669?style=for-the-badge&logo=cashapp&logoColor=white)](https://forms.gle/5QWPv4pqVaXKXz3i7)
 [![Jenjang Peserta](https://img.shields.io/badge/Jenjang-Mahasiswa_S1_Nasional-d97706?style=for-the-badge&logo=mortarboard&logoColor=white)](#2-sasaran-peserta-dan-ketentuan-tim)
 
@@ -217,10 +217,10 @@ Setiap tim wajib mengumpulkan **3 (tiga) komponen luaran utama**:
 | Tahapan Lomba | Rentang Tanggal | Keterangan |
 | :--- | :--- | :--- |
 | **Publikasi Lomba** | Jumat, 20 November 2026 | Pembukaan sosialisasi resmi AXIS 2026 |
-| **Periode Pendaftaran** | **20 - 30 November 2026** | Pengisian form registrasi & pembayaran Rp50.000,- |
-| **Pengembangan & Submisi** | **20 Nov - 9 Des 2026** | Batas akhir pengumpulan karya: **9 Des 2026, 23.59 WIB** |
-| **Masa Penjurian** | 10 - 11 Desember 2026 | Evaluasi live system, repositori, dokumen PDF, dan video |
-| **Pengumuman Juara** | **Sabtu, 12 Desember 2026** | Acara Puncak & awarding GALAKSI 2026 |
+| **Pendaftaran Tim (Diperpanjang)** | **20 November – 25 Desember 2026** | Pengisian form registrasi & pembayaran Rp50.000,- |
+| **Pengembangan & Pengumpulan Karya (Diperpanjang)** | **20 November – 25 Desember 2026** | Batas akhir pengumpulan karya: **25 Desember 2026, 23.59 WIB** |
+| **Masa Penilaian** | 26–27 Desember 2026 | Evaluasi live system, repositori, dokumen PDF, dan video |
+| **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | Acara Puncak & awarding GALAKSI 2026 |
 
 ---
 
@@ -241,7 +241,7 @@ Penilaian dilakukan secara objektif oleh dewan juri ahli dengan total bobot **10
 
 1. **Orisinalitas**: Karya harus merupakan buatan orisinal tim peserta. Penggunaan template atau library *open source* wajib mencantumkan atribusi lisensi yang sah. Plagiarisme akan berakibat diskualifikasi langsung.
 2. **Kesesuaian Kategori**: Aplikasi harus konsisten menjawab studi kasus kategori yang dipilih (Kategori A, B, atau C).
-3. **Ketersediaan Akses Juri**: Live link, repositori GitHub, dan video wajib dapat diakses publik selama masa penilaian (10-11 Desember 2026).
+3. **Ketersediaan Akses Juri**: Live link, repositori GitHub, dan video wajib dapat diakses publik selama masa penilaian (26–27 Desember 2026).
 4. **Keputusan Juri**: Keputusan dewan juri bersifat **final, independen, dan tidak dapat diganggu gugat**.
 
 ---

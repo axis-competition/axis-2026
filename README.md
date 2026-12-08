@@ -37,8 +37,8 @@
 | :--- | :--- | :--- |
 | 🌐 **Landing Page Kompetisi** | [axis-competition.github.io/axis-2026](https://axis-competition.github.io/axis-2026/) | Portal utama interaktif AXIS 2026 |
 | 📖 **Web Guidebook Resmi** | [axis-competition.github.io/axis-2026/guidebook.html](https://axis-competition.github.io/axis-2026/guidebook.html) | Panduan lengkap (siap cetak PDF / `Ctrl+P`) |
-| 📝 **Form Pendaftaran** | [forms.gle/5QWPv4pqVaXKXz3i7](https://forms.gle/5QWPv4pqVaXKXz3i7) | Pendaftaran tim dibuka 20 - 30 November 2026 |
-| 📤 **Form Pengumpulan Karya** | [forms.gle/z6LmuzqaYRqVUZaNA](https://forms.gle/z6LmuzqaYRqVUZaNA) | Batas akhir pengumpulan: 9 Desember 2026 (23.59 WIB) |
+| 📝 **Form Pendaftaran** | [forms.gle/5QWPv4pqVaXKXz3i7](https://forms.gle/5QWPv4pqVaXKXz3i7) | Pendaftaran tim diperpanjang hingga 25 Desember 2026 |
+| 📤 **Form Pengumpulan Karya** | [forms.gle/z6LmuzqaYRqVUZaNA](https://forms.gle/z6LmuzqaYRqVUZaNA) | Batas akhir pengumpulan: 25 Desember 2026 (23.59 WIB) |
 | 📦 **Template Repositori** | [github.com/axis-competition/submission-template](https://github.com/axis-competition/submission-template) | Template resmi struktur folder & README karya peserta |
 | 💬 **Layanan Informasi (WA)** | [+62 851-8107-9659](https://wa.me/6285181079659) | Narahubung resmi panitia pelaksana |
 
@@ -126,10 +126,10 @@ Saat batas akhir submisi, setiap tim wajib mengumpulkan **3 (tiga) berkas luaran
 | No | Tahapan Kegiatan | Rentang Waktu | Deskripsi Pelaksanaan |
 | :-: | :--- | :--- | :--- |
 | **01** | **Publikasi Lomba Resmi** | 20 November 2026 | Pembukaan sosialisasi kompetisi AXIS 2026 & rilis berkas panduan |
-| **02** | **Periode Pendaftaran Tim** | **20 - 30 November 2026** | Pengisian formulir pendaftaran & pembayaran registrasi Rp50.000,- |
-| **03** | **Pengembangan & Submisi Karya** | **20 Nov - 9 Des 2026** | Masa pengerjaan karya (Deadline: **9 Desember 2026, 23.59 WIB**) |
-| **04** | **Proses Penjurian** | **10 - 11 Desember 2026** | Evaluasi komprehensif live web, source code, dokumen PDF & video |
-| **05** | **Pengumuman Juara** | **Sabtu, 12 Desember 2026** | Pengumuman pemenang pada Acara Puncak perhelatan GALAKSI 2026 |
+| **02** | **Pendaftaran Tim (Diperpanjang)** | **20 November – 25 Desember 2026** | Pengisian formulir pendaftaran & pembayaran registrasi Rp50.000,- |
+| **03** | **Pengembangan & Pengumpulan Karya (Diperpanjang)** | **20 November – 25 Desember 2026** | Masa pengerjaan karya (Deadline: **25 Desember 2026, 23.59 WIB**) |
+| **04** | **Masa Penilaian** | **26–27 Desember 2026** | Evaluasi komprehensif live web, source code, dokumen PDF & video |
+| **05** | **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | Pengumuman pemenang pada Acara Puncak perhelatan GALAKSI 2026 |
 
 ---
 
