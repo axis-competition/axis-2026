@@ -7,7 +7,7 @@
 <br/><br/>
 
 <a href="https://axis-competition.github.io/axis-2026/">
-  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-typing.svg" alt="AXIS 2026 Live Status & Tagline" width="100%">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-typing.svg?v=2" alt="AXIS 2026 Live Status and Tagline" width="100%">
 </a>
 
 <br/><br/>
