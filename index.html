@@ -776,92 +776,6 @@
       transform: translateX(-50%) translateY(0);
     }
 
-    /* ===== HOST & MEDIA PARTNER ===== */
-    .partner-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.25rem;
-      max-width: 720px;
-      margin: 2.75rem auto 0;
-    }
-
-    .partner-card {
-      background: var(--card-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.5rem 1.35rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
-    }
-
-    .partner-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-hover);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
-    }
-
-    .partner-role {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--g4);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 1rem;
-    }
-
-    .partner-logo-plate {
-      background: rgba(255, 255, 255, 0.95);
-      border-radius: 12px;
-      height: 82px;
-      min-width: 170px;
-      padding: 0.75rem 1.25rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 0.95rem;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
-    }
-
-    .partner-logo-plate img {
-      max-height: 58px;
-      max-width: 165px;
-      width: auto;
-      height: auto;
-      object-fit: contain;
-    }
-
-    .partner-logo-plate.is-wordmark img {
-      max-height: 36px;
-      max-width: 175px;
-    }
-
-    .partner-name {
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--white);
-      margin-bottom: 0.2rem;
-    }
-
-    .partner-sub {
-      font-size: 0.8rem;
-      color: var(--g4);
-      line-height: 1.45;
-    }
-
-    @media (max-width: 640px) {
-      .partner-grid {
-        grid-template-columns: 1fr;
-        max-width: 360px;
-      }
-    }
-
     @media (max-width: 520px) {
       .univ-grid {
         gap: 0.65rem;
@@ -973,25 +887,6 @@
         <div class="univ-tile" tabindex="0" aria-label="Universitas Katolik De La Salle Manado">
           <img src="assets/logos/delasalle.png" alt="Logo Universitas Katolik De La Salle Manado" loading="lazy">
           <div class="univ-tooltip">Unika De La Salle Manado<span>Manado, Sulawesi Utara</span></div>
-        </div>
-      </div>
-
-      <div class="partner-grid" aria-label="Tuan Rumah dan Media Partner">
-        <div class="partner-card">
-          <div class="partner-role">Tuan Rumah</div>
-          <div class="partner-logo-plate">
-            <img src="assets/logos/himasi.png" alt="Logo HIMASI UIN Suska Riau" loading="lazy">
-          </div>
-          <div class="partner-name">HIMASI</div>
-          <div class="partner-sub">Sistem Informasi · FST UIN Suska Riau</div>
-        </div>
-        <div class="partner-card">
-          <div class="partner-role">Media Partner</div>
-          <div class="partner-logo-plate is-wordmark">
-            <img src="assets/logos/mediasi.png" alt="Logo MEDIASI Media Partner" loading="lazy">
-          </div>
-          <div class="partner-name">MEDIASI</div>
-          <div class="partner-sub">Official Media Partner AXIS 2026</div>
         </div>
       </div>
     </section>
