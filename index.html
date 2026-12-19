@@ -648,6 +648,158 @@
       .cta-card { padding: 2.25rem 1.25rem; }
     }
 
+    /* ===== PARTICIPATING UNIVERSITIES ===== */
+    .univ-section {
+      padding: 2.5rem 0 3.5rem;
+    }
+
+    .univ-stats {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 0 auto 2.25rem;
+    }
+
+    .univ-stat {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.55rem 1.25rem;
+    }
+
+    .univ-stat-num {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .univ-stat-label {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--g4);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .univ-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.15rem;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .univ-tile {
+      position: relative;
+      width: 116px;
+      height: 116px;
+      border-radius: 16px;
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      cursor: default;
+      transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .univ-tile:hover,
+    .univ-tile:focus-visible {
+      transform: translateY(-4px);
+      border-color: var(--border-hover);
+      background: rgba(255, 255, 255, 0.06);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
+      outline: none;
+    }
+
+    .univ-tile img {
+      max-width: 74px;
+      max-height: 74px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
+      transition: transform 0.28s ease;
+    }
+
+    .univ-tile:hover img,
+    .univ-tile:focus-visible img {
+      transform: scale(1.07);
+    }
+
+    .univ-tooltip {
+      position: absolute;
+      bottom: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      background: #141414;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--white);
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      line-height: 1.35;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      z-index: 30;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.65);
+      text-align: center;
+    }
+
+    .univ-tooltip span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: var(--g4);
+      margin-top: 2px;
+    }
+
+    .univ-tile:hover .univ-tooltip,
+    .univ-tile:focus-visible .univ-tooltip {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .univ-note {
+      text-align: center;
+      margin-top: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--g5);
+      letter-spacing: 0.03em;
+    }
+
+    @media (max-width: 520px) {
+      .univ-tile {
+        width: 96px;
+        height: 96px;
+        padding: 0.8rem;
+      }
+      .univ-tile img {
+        max-width: 62px;
+        max-height: 62px;
+      }
+      .univ-stat {
+        padding: 0.45rem 0.95rem;
+      }
+    }
+
     @media print {
       body { background: white !important; color: black !important; }
       #starfield, #binary-rain { display: none !important; }
@@ -690,6 +842,60 @@
         </a>
       </div>
     </header>
+
+    <!-- PERGURUAN TINGGI PESERTA -->
+    <section class="section univ-section" aria-label="Perguruan Tinggi Peserta">
+      <h2 class="section-title">Perguruan Tinggi Peserta</h2>
+      <p class="section-desc">Mahasiswa dari berbagai perguruan tinggi lintas pulau di Indonesia telah bergabung pada AXIS 2026.</p>
+
+      <div class="univ-stats">
+        <div class="univ-stat">
+          <span class="univ-stat-num">7</span>
+          <span class="univ-stat-label">Perguruan Tinggi</span>
+        </div>
+        <div class="univ-stat">
+          <span class="univ-stat-num">16</span>
+          <span class="univ-stat-label">Tim Terdaftar</span>
+        </div>
+        <div class="univ-stat">
+          <span class="univ-stat-num">4</span>
+          <span class="univ-stat-label">Pulau Nusantara</span>
+        </div>
+      </div>
+
+      <div class="univ-grid">
+        <div class="univ-tile" tabindex="0" aria-label="UIN Sultan Syarif Kasim Riau, Pekanbaru">
+          <img src="assets/logos/uin-suska.png" alt="Logo UIN Sultan Syarif Kasim Riau" loading="lazy">
+          <div class="univ-tooltip">UIN Sultan Syarif Kasim Riau<span>Pekanbaru, Riau</span></div>
+        </div>
+        <div class="univ-tile" tabindex="0" aria-label="Universitas Riau, Pekanbaru">
+          <img src="assets/logos/unri.png" alt="Logo Universitas Riau" loading="lazy">
+          <div class="univ-tooltip">Universitas Riau<span>Pekanbaru, Riau</span></div>
+        </div>
+        <div class="univ-tile" tabindex="0" aria-label="Universitas Ahmad Dahlan, Yogyakarta">
+          <img src="assets/logos/uad.png" alt="Logo Universitas Ahmad Dahlan" loading="lazy">
+          <div class="univ-tooltip">Universitas Ahmad Dahlan<span>Yogyakarta</span></div>
+        </div>
+        <div class="univ-tile" tabindex="0" aria-label="Universitas Katolik Widya Mandala Surabaya">
+          <img src="assets/logos/ukwms.png" alt="Logo Universitas Katolik Widya Mandala Surabaya" loading="lazy">
+          <div class="univ-tooltip">Unika Widya Mandala Surabaya<span>Surabaya, Jawa Timur</span></div>
+        </div>
+        <div class="univ-tile" tabindex="0" aria-label="Universitas Udayana, Bali">
+          <img src="assets/logos/unud.png" alt="Logo Universitas Udayana" loading="lazy">
+          <div class="univ-tooltip">Universitas Udayana<span>Bali</span></div>
+        </div>
+        <div class="univ-tile" tabindex="0" aria-label="Universitas Hasanuddin, Makassar">
+          <img src="assets/logos/unhas.png" alt="Logo Universitas Hasanuddin" loading="lazy">
+          <div class="univ-tooltip">Universitas Hasanuddin<span>Makassar, Sulawesi Selatan</span></div>
+        </div>
+        <div class="univ-tile" tabindex="0" aria-label="Universitas Katolik De La Salle Manado">
+          <img src="assets/logos/delasalle.png" alt="Logo Universitas Katolik De La Salle Manado" loading="lazy">
+          <div class="univ-tooltip">Unika De La Salle Manado<span>Manado, Sulawesi Utara</span></div>
+        </div>
+      </div>
+
+      <p class="univ-note">Data per 19 Desember 2026 · Arahkan kursor atau ketuk logo untuk melihat nama kampus · Pendaftaran masih dibuka hingga 25 Desember 2026</p>
+    </section>
 
     <!-- KATEGORI -->
     <section class="section">
