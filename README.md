@@ -1,18 +1,21 @@
 <div align="center">
 
-# 🌐 AXIS 2026
-### **Application eXcellence in Information Systems**
-#### *Frontend Development Competition*
+<a href="https://axis-competition.github.io/axis-2026/">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS. Application eXcellence in Information Systems" width="100%">
+</a>
 
-<p align="center">
-  <em>"Where Innovation Meets Web Technology"</em>
-</p>
+<br/><br/>
 
-[![Status](https://img.shields.io/badge/Status-Registration_Open-success?style=for-the-badge&logo=github)](https://forms.gle/5QWPv4pqVaXKXz3i7)
-[![Website](https://img.shields.io/badge/Website-axis--2026-black?style=for-the-badge&logo=googlechrome)](https://axis-competition.github.io/axis-2026/)
-[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-black?style=for-the-badge&logo=gitbook)](https://axis-competition.github.io/axis-2026/guidebook.html)
+<a href="https://axis-competition.github.io/axis-2026/">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-typing.svg" alt="AXIS 2026 Live Status & Tagline" width="100%">
+</a>
 
-[![Target](https://img.shields.io/badge/Peserta-Mahasiswa_S1-black?style=for-the-badge&logo=academia)](https://github.com/axis-competition/axis-2026)
+<br/><br/>
+
+[![Status](https://img.shields.io/badge/Status-Extended_25_Des-16a34a?style=for-the-badge&logo=github&logoColor=white)](https://forms.gle/5QWPv4pqVaXKXz3i7)
+[![Website](https://img.shields.io/badge/Website-axis--2026-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://axis-competition.github.io/axis-2026/)
+[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-171717?style=for-the-badge&logo=gitbook&logoColor=white)](https://axis-competition.github.io/axis-2026/guidebook.html)
+[![Target](https://img.shields.io/badge/Peserta-Mahasiswa_S1-262626?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/axis-competition/axis-2026)
 
 <br>
 
@@ -122,6 +125,10 @@ Saat batas akhir submisi, setiap tim wajib mengumpulkan **3 (tiga) berkas luaran
 ---
 
 ## 📅 Jadwal Pelaksanaan (Timeline)
+
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-timeline-bar.svg" alt="Timeline Batch 1 AXIS 2026" width="100%">
+
+<br/>
 
 | No | Tahapan Kegiatan | Rentang Waktu | Deskripsi Pelaksanaan |
 | :-: | :--- | :--- | :--- |
