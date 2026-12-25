@@ -7,15 +7,15 @@
 <br/><br/>
 
 <a href="https://axis-competition.github.io/axis-2026/">
-  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-status.svg" alt="AXIS 2026 Live Status and Tagline" width="100%">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-status.svg?v=2" alt="AXIS 2026 Live Status - Masa Penjurian" width="100%">
 </a>
 
 <br/><br/>
 
-[![Status](https://img.shields.io/badge/Status-Extended_25_Des-16a34a?style=for-the-badge&logo=github&logoColor=white)](https://forms.gle/5QWPv4pqVaXKXz3i7)
+[![Status](https://img.shields.io/badge/Status-Masa_Penjurian-f59e0b?style=for-the-badge&logo=github&logoColor=white)](https://axis-competition.github.io/axis-2026/)
+[![Peserta](https://img.shields.io/badge/Peserta-45_Tim_%C2%B7_16_Kampus-171717?style=for-the-badge&logo=academia&logoColor=white)](https://axis-competition.github.io/axis-2026/)
 [![Website](https://img.shields.io/badge/Website-axis--2026-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://axis-competition.github.io/axis-2026/)
-[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-171717?style=for-the-badge&logo=gitbook&logoColor=white)](https://axis-competition.github.io/axis-2026/guidebook.html)
-[![Target](https://img.shields.io/badge/Peserta-Mahasiswa_S1-262626?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/axis-competition/axis-2026)
+[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-262626?style=for-the-badge&logo=gitbook&logoColor=white)](https://axis-competition.github.io/axis-2026/guidebook.html)
 
 <br>
 
@@ -34,14 +34,17 @@
 
 ---
 
+> [!NOTE]
+> **Status Kompetisi — Masa Penjurian (26–27 Desember 2026):** Pendaftaran dan pengumpulan karya telah resmi ditutup (25 Desember 2026, 23.59 WIB) dengan **45 tim** dari **16 perguruan tinggi** lintas **5 pulau Nusantara**. Mohon pastikan website *live* dan repositori GitHub tim tetap aktif selama proses penilaian. Pengumuman pemenang: **Senin, 28 Desember 2026** pada acara puncak **GALAKSI 2026**.
+
 ## 📌 Tautan Penting Kegiatan
 
 | Kebutuhan | Tautan Akses Langsung | Keterangan |
 | :--- | :--- | :--- |
 | 🌐 **Landing Page Kompetisi** | [axis-competition.github.io/axis-2026](https://axis-competition.github.io/axis-2026/) | Portal utama interaktif AXIS 2026 |
 | 📖 **Web Guidebook Resmi** | [axis-competition.github.io/axis-2026/guidebook.html](https://axis-competition.github.io/axis-2026/guidebook.html) | Panduan lengkap (siap cetak PDF / `Ctrl+P`) |
-| 📝 **Form Pendaftaran** | [forms.gle/5QWPv4pqVaXKXz3i7](https://forms.gle/5QWPv4pqVaXKXz3i7) | Pendaftaran tim diperpanjang hingga 25 Desember 2026 |
-| 📤 **Form Pengumpulan Karya** | [forms.gle/z6LmuzqaYRqVUZaNA](https://forms.gle/z6LmuzqaYRqVUZaNA) | Batas akhir pengumpulan: 25 Desember 2026 (23.59 WIB) |
+| 📝 **Form Pendaftaran** | [forms.gle/5QWPv4pqVaXKXz3i7](https://forms.gle/5QWPv4pqVaXKXz3i7) | *(Ditutup — 25 Desember 2026)* |
+| 📤 **Form Pengumpulan Karya** | [forms.gle/z6LmuzqaYRqVUZaNA](https://forms.gle/z6LmuzqaYRqVUZaNA) | *(Ditutup — 25 Desember 2026, 23.59 WIB)* |
 | 📦 **Template Repositori** | [github.com/axis-competition/submission-template](https://github.com/axis-competition/submission-template) | Template resmi struktur folder & README karya peserta |
 | 💬 **Layanan Informasi (WA)** | [+62 851-8107-9659](https://wa.me/6285181079659) | Narahubung resmi panitia pelaksana |
 
@@ -126,17 +129,17 @@ Saat batas akhir submisi, setiap tim wajib mengumpulkan **3 (tiga) berkas luaran
 
 ## 📅 Jadwal Pelaksanaan (Timeline)
 
-<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-timeline-bar.svg" alt="Timeline Batch 1 AXIS 2026" width="100%">
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-timeline-bar.svg?v=2" alt="Timeline Batch 1 AXIS 2026 - Masa Penjurian" width="100%">
 
 <br/>
 
-| No | Tahapan Kegiatan | Rentang Waktu | Deskripsi Pelaksanaan |
-| :-: | :--- | :--- | :--- |
-| **01** | **Publikasi Lomba Resmi** | 20 November 2026 | Pembukaan sosialisasi kompetisi AXIS 2026 & rilis berkas panduan |
-| **02** | **Pendaftaran Tim (Diperpanjang)** | **20 November – 25 Desember 2026** | Pengisian formulir pendaftaran & pembayaran registrasi Rp50.000,- |
-| **03** | **Pengembangan & Pengumpulan Karya (Diperpanjang)** | **20 November – 25 Desember 2026** | Masa pengerjaan karya (Deadline: **25 Desember 2026, 23.59 WIB**) |
-| **04** | **Masa Penilaian** | **26–27 Desember 2026** | Evaluasi komprehensif live web, source code, dokumen PDF & video |
-| **05** | **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | Pengumuman pemenang pada Acara Puncak perhelatan GALAKSI 2026 |
+| No | Tahapan Kegiatan | Rentang Waktu | Status | Deskripsi Pelaksanaan |
+| :-: | :--- | :--- | :---: | :--- |
+| **01** | **Publikasi Lomba Resmi** | 20 November 2026 | ✅ Selesai | Pembukaan sosialisasi kompetisi AXIS 2026 & rilis berkas panduan |
+| **02** | **Pendaftaran Tim *(Diperpanjang)*** | 20 November – 25 Desember 2026 | ✅ Ditutup | 45 tim terdaftar dari 16 perguruan tinggi (5 pulau Nusantara) |
+| **03** | **Pengembangan & Pengumpulan Karya *(Diperpanjang)*** | 20 November – 25 Desember 2026 | ✅ Ditutup | Penyerahan karya (Deadline: 25 Desember 2026, 23.59 WIB) |
+| **04** | **Masa Penilaian** | **26–27 Desember 2026** | 🟡 **Berlangsung** | Evaluasi komprehensif live web, source code, dokumen PDF & video |
+| **05** | **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | ⏳ Mendatang | Pengumuman pemenang pada Acara Puncak perhelatan GALAKSI 2026 |
 
 ---
 
