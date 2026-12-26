@@ -802,6 +802,103 @@
       .card, .theme-card, .cta-card, .tl-card { background: #fafafa !important; border: 1px solid #ddd !important; }
       * { color: black !important; }
     }
+    /* ===== ROAD TO AWARDING ===== */
+    .award-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      margin: 0 0 1.8rem;
+      padding: clamp(1.4rem, 4vw, 3rem);
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 20px;
+      background: radial-gradient(ellipse at top, #202020 0%, #0d0d0d 55%, #050505 100%);
+      box-shadow: 0 24px 80px rgba(0,0,0,.55);
+    }
+    .award-hero::before {
+      content: '';
+      pointer-events: none;
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 32px 32px;
+      mask-image: linear-gradient(to bottom, black, transparent 85%);
+    }
+    .award-kicker {
+      display: inline-flex; align-items: center; gap: .6rem;
+      padding: .35rem .75rem;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 999px;
+      font: 500 .7rem var(--font-mono);
+      letter-spacing: .12em; text-transform: uppercase;
+      color: var(--g2);
+    }
+    .award-kicker .status-dot {
+      width: 7px; height: 7px; border-radius: 100%;
+      background: #fff; box-shadow: 0 0 12px rgba(255,255,255,.6);
+    }
+    .award-heading {
+      font: 700 clamp(2rem, 5.8vw, 3.8rem)/1.08 var(--font-display);
+      letter-spacing: -.045em;
+      margin: 1.15rem 0 .65rem;
+      text-wrap: balance;
+    }
+    .award-date { color: var(--g3); font-size: .92rem; }
+    .count-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: .6rem; max-width: 680px; margin: 1.8rem auto 1rem;
+    }
+    .count-cell {
+      position: relative; min-width: 0; padding: clamp(.7rem, 3vw, 1.2rem) .35rem;
+      border-radius: 12px; border: 1px solid var(--border);
+      background: rgba(255,255,255,.045);
+    }
+    .count-value {
+      display: block; font: 600 clamp(1.65rem, 5.5vw, 3.3rem)/1.1 var(--font-mono);
+      font-variant-numeric: tabular-nums; letter-spacing: -.06em;
+      color: var(--white);
+    }
+    .count-label {
+      display: block; margin-top: .4rem; font: 500 clamp(.58rem, 1.6vw, .72rem) var(--font-mono);
+      letter-spacing: .09em; text-transform: uppercase; color: var(--g4);
+    }
+    .award-note { color: var(--g4); font-size: .83rem; line-height: 1.6; margin: .9rem auto 0; max-width: 570px; }
+    .closed-status {
+      margin: 1.1rem auto 1.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem;
+      color: var(--g3); font: 500 .72rem var(--font-mono); text-transform: uppercase; letter-spacing: .045em;
+    }
+    .closed-status span { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--border); border-radius: 999px; padding: .4rem .75rem; background: #111; }
+    .closed-status .material-symbols-rounded { font-size: .9rem; }
+    .jury-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .85rem; }
+    .jury-card {
+      min-width: 0; overflow: hidden; position: relative; border: 1px solid var(--border);
+      border-radius: 16px; background: linear-gradient(145deg,#171717,#080808 70%);
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .jury-card:hover { border-color: var(--border-hover); transform: translateY(-3px); }
+    .jury-portrait {
+      position: relative; aspect-ratio: 1.05; isolation: isolate; overflow: hidden; display: grid; place-items: center;
+      background: radial-gradient(ellipse at 50% 38%,#363636 0%,#141414 54%,#080808 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .jury-portrait::before {
+      content: ''; position: absolute; inset: 10%; z-index: -1;
+      border: 1px solid rgba(255,255,255,.08); border-radius: 50%;
+    }
+    .jury-portrait svg { width: 70%; height: 82%; color: #090909; filter: drop-shadow(0 0 18px #515151); }
+    .jury-index { position: absolute; top: .85rem; left: .85rem; font: 500 .73rem var(--font-mono); color: var(--g3); letter-spacing: .08em; }
+    .jury-copy { display: flex; flex-direction: column; min-height: 140px; padding: 1.1rem; }
+    .jury-role { font: 600 clamp(.95rem, 2vw, 1.15rem)/1.35 var(--font-display); color: #fff; overflow-wrap: anywhere; margin-bottom: .9rem; }
+    .jury-reveal { margin-top: auto; display: inline-flex; align-items: center; gap: .4rem; color: var(--g4); font: 500 .65rem/1.5 var(--font-mono); text-transform: uppercase; letter-spacing: .05em; }
+    .jury-reveal .material-symbols-rounded { font-size: .95rem; }
+    .podium-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.85rem; }
+    .podium-card { text-align:center; min-width:0; padding:1.6rem .9rem; border:1px solid var(--border); border-radius:14px; background:linear-gradient(160deg,#171717,#080808); }
+    .podium-card .material-symbols-rounded { font-size:1.9rem; color:var(--g3); margin-bottom:.5rem; }
+    .podium-rank { font:700 clamp(1.2rem,3vw,1.6rem) var(--font-display); margin-bottom:.35rem; }
+    .podium-lock { color:var(--g4); font:500 .72rem/1.5 var(--font-mono); letter-spacing:.05em; }
+    @media (max-width: 760px) { .jury-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .jury-copy { min-height: 124px; } }
+    @media (max-width: 420px) { .count-grid { gap: .35rem; } .count-cell { padding: .75rem .1rem; } .jury-grid { gap:.6rem; } .jury-copy { padding:.8rem; min-height: 132px; } .podium-grid { gap:.45rem; } .podium-card { padding:1rem .3rem; } .podium-lock { font-size:.65rem; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .jury-card { transition: none; } #starfield, #binary-rain { display: none; } }
   </style>
 </head>
 <body>
@@ -823,13 +920,27 @@
         <div class="theme-text">"Empowering Organizations & Digital Enterprises through Innovative and User-Centered Web Interfaces"</div>
       </div>
 
+      <div class="award-hero" aria-labelledby="award-heading">
+        <div class="award-kicker"><span class="status-dot" aria-hidden="true"></span> ROAD TO AWARDING</div>
+        <h2 class="award-heading" id="award-heading">The Moment of Excellence Is Coming.</h2>
+        <p class="award-date">Pengumuman Pemenang &middot; <time datetime="2026-12-28T15:00:00+07:00">Senin, 28 Desember 2026 &middot; 15.00 WIB</time></p>
+        <div class="count-grid" id="award-countdown" aria-label="Hitung mundur menuju pengumuman" role="timer" aria-live="off">
+          <div class="count-cell"><span class="count-value" data-count="days">--</span><span class="count-label">Hari</span></div>
+          <div class="count-cell"><span class="count-value" data-count="hours">--</span><span class="count-label">Jam</span></div>
+          <div class="count-cell"><span class="count-value" data-count="minutes">--</span><span class="count-label">Menit</span></div>
+          <div class="count-cell"><span class="count-value" data-count="seconds">--</span><span class="count-label">Detik</span></div>
+        </div>
+        <p class="award-note" id="award-message">Nantikan hasil resmi penjurian pada acara pengumuman AXIS 2026.</p>
+        <noscript><p class="award-note">Pengumuman dijadwalkan pada 28 Desember 2026 pukul 15.00 WIB.</p></noscript>
+      </div>
+
+      <div class="closed-status" aria-label="Status pendaftaran dan pengumpulan">
+        <span><span class="material-symbols-rounded" aria-hidden="true">lock</span> Pendaftaran ditutup</span>
+        <span><span class="material-symbols-rounded" aria-hidden="true">lock</span> Pengumpulan karya ditutup</span>
+      </div>
       <div class="hero-buttons">
-        <a href="https://forms.gle/5QWPv4pqVaXKXz3i7" target="_blank" class="btn btn-solid">
-          <span class="material-symbols-rounded">edit_note</span> Form Pendaftaran
-        </a>
-        <a href="https://forms.gle/z6LmuzqaYRqVUZaNA" target="_blank" class="btn btn-ghost">
-          <span class="material-symbols-rounded">upload_file</span> Pengumpulan Karya
-        </a>
+        <a href="#pengumuman" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span> Menuju Pengumuman</a>
+        <a href="#dewan-juri" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">groups</span> Dewan Juri</a>
         <a href="./guidebook.html" class="btn btn-ghost">
           <span class="material-symbols-rounded">menu_book</span> Baca Guidebook
         </a>
@@ -838,6 +949,54 @@
         </a>
       </div>
     </header>
+
+    <!-- MYSTERY JURY PANEL (anonymous placeholders only) -->
+    <section class="section" id="dewan-juri" aria-labelledby="jury-heading">
+      <h2 class="section-title" id="jury-heading">Meet Our Judges</h2>
+      <p class="section-desc">Empat perspektif keilmuan dan teknologi, satu standar penilaian. Identitas dewan juri akan diperkenalkan melalui pengumuman resmi panitia.</p>
+      <div class="jury-grid">
+        <article class="jury-card">
+          <div class="jury-portrait" aria-hidden="true">
+            <span class="jury-index">JUDGE / 01</span>
+            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          </div>
+          <div class="jury-copy">
+            <h3 class="jury-role">Information Systems &amp; IT Management</h3>
+            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+          </div>
+        </article>
+        <article class="jury-card">
+          <div class="jury-portrait" aria-hidden="true">
+            <span class="jury-index">JUDGE / 02</span>
+            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          </div>
+          <div class="jury-copy">
+            <h3 class="jury-role">Artificial Intelligence &amp; Data Science</h3>
+            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+          </div>
+        </article>
+        <article class="jury-card">
+          <div class="jury-portrait" aria-hidden="true">
+            <span class="jury-index">JUDGE / 03</span>
+            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          </div>
+          <div class="jury-copy">
+            <h3 class="jury-role">SQA &amp; SWE | Business Process Oriented</h3>
+            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+          </div>
+        </article>
+        <article class="jury-card">
+          <div class="jury-portrait" aria-hidden="true">
+            <span class="jury-index">JUDGE / 04</span>
+            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          </div>
+          <div class="jury-copy">
+            <h3 class="jury-role">Cybersecurity &amp; AI Engineering</h3>
+            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <!-- PERGURUAN TINGGI PESERTA -->
     <section class="section univ-section" aria-label="Perguruan Tinggi Peserta">
@@ -852,6 +1011,10 @@
         <div class="univ-stat">
           <span class="univ-stat-num">45</span>
           <span class="univ-stat-label">Tim Terdaftar</span>
+        </div>
+        <div class="univ-stat">
+          <span class="univ-stat-num">121</span>
+          <span class="univ-stat-label">Anggota Terdaftar</span>
         </div>
         <div class="univ-stat">
           <span class="univ-stat-num">5</span>
@@ -1063,7 +1226,7 @@
         <div class="tl-item">
           <div class="tl-dot"></div>
           <div class="tl-card">
-            <span class="tl-date">Senin, 28 Desember 2026</span>
+            <span class="tl-date">Senin, 28 Desember 2026 &middot; 15.00 WIB</span>
             <div class="tl-title">Pengumuman Pemenang</div>
             <div class="tl-desc">Sesi pengumuman pemenang pada acara puncak perhelatan GALAKSI 2026.</div>
           </div>
@@ -1084,17 +1247,17 @@
         </div>
         <div class="card score-card">
           <div class="score-pct">30%</div>
-          <div class="score-title">Analisis & Perancangan</div>
+          <div class="score-title">Analisis &amp; Perancangan Sistem</div>
           <p class="score-text"> Kesesuaian kebutuhan pengguna, alur navigasi, dan rancangan layar.</p>
         </div>
         <div class="card score-card">
           <div class="score-pct">20%</div>
-          <div class="score-title">UI/UX & Responsivitas</div>
+          <div class="score-title">UI/UX dan Responsivitas</div>
           <p class="score-text">Kemudahan penggunaan (usability), konsistensi desain antarmuka, kejelasan sistem navigasi, serta adaptasi layout pada desktop dan smartphone.</p>
         </div>
         <div class="card score-card">
           <div class="score-pct">15%</div>
-          <div class="score-title">Inovasi & Kelayakan Solusi</div>
+          <div class="score-title">Inovasi, Manfaat &amp; Kelayakan</div>
           <p class="score-text">Orisinalitas gagasan pembeda, dampak nyata pada efisiensi kerja organisasi, potensi implementasi operasional, dan skalabilitas sistem.</p>
         </div>
       </div>
@@ -1120,11 +1283,11 @@
         </div>
         <div class="info-list-item">
           <div class="info-key"><span class="material-symbols-rounded">edit_note</span> Pendaftaran</div>
-          <div class="info-val"><a href="https://forms.gle/5QWPv4pqVaXKXz3i7" target="_blank">forms.gle/5QWPv4pqVaXKXz3i7</a></div>
+          <div class="info-val">Ditutup pada 25 Desember 2026</div>
         </div>
         <div class="info-list-item">
           <div class="info-key"><span class="material-symbols-rounded">upload_file</span> Pengumpulan</div>
-          <div class="info-val"><a href="https://forms.gle/z6LmuzqaYRqVUZaNA" target="_blank">forms.gle/z6LmuzqaYRqVUZaNA</a></div>
+          <div class="info-val">Ditutup pada 25 Desember 2026, 23.59 WIB</div>
         </div>
         <div class="info-list-item">
           <div class="info-key"><span class="material-symbols-rounded">folder_zip</span> Template</div>
@@ -1138,18 +1301,23 @@
     </section>
 
     <!-- CTA -->
-    <div class="cta-card">
-      <div class="cta-title">Siap Berkompetisi?</div>
-      <p class="cta-desc">Tunjukkan kemampuan terbaik tim Anda dalam membangun sistem web yang inovatif dan tangguh di panggung nasional GALAKSI 2026.</p>
-      <div class="hero-buttons">
-        <a href="https://forms.gle/5QWPv4pqVaXKXz3i7" target="_blank" class="btn btn-solid">
-          <span class="material-symbols-rounded">rocket_launch</span> Daftar Sekarang
-        </a>
-        <a href="./guidebook.html" class="btn btn-ghost">
-          <span class="material-symbols-rounded">menu_book</span> Panduan Lengkap
-        </a>
+    <section class="section" id="pengumuman" aria-labelledby="winners-heading">
+      <h2 class="section-title" id="winners-heading">The Winners</h2>
+      <p class="section-desc">Hasil resmi akan diumumkan setelah penetapan oleh dewan juri.</p>
+      <div class="podium-grid">
+        <article class="podium-card"><span class="material-symbols-rounded" aria-hidden="true">lock</span><h3 class="podium-rank">Juara I</h3><p class="podium-lock">TO BE ANNOUNCED</p></article>
+        <article class="podium-card"><span class="material-symbols-rounded" aria-hidden="true">lock</span><h3 class="podium-rank">Juara II</h3><p class="podium-lock">TO BE ANNOUNCED</p></article>
+        <article class="podium-card"><span class="material-symbols-rounded" aria-hidden="true">lock</span><h3 class="podium-rank">Juara III</h3><p class="podium-lock">TO BE ANNOUNCED</p></article>
       </div>
-    </div>
+      <div class="cta-card">
+        <div class="cta-title">See You at the Awarding.</div>
+        <p class="cta-desc">Terima kasih kepada seluruh peserta AXIS 2026. Nantikan pengumuman hasil kompetisi pada 28 Desember 2026.</p>
+        <div class="hero-buttons">
+          <a href="./guidebook.html" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">menu_book</span> Panduan Lengkap</a>
+          <a href="https://wa.me/6285181079659" target="_blank" rel="noopener noreferrer" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">chat</span> WhatsApp Panitia</a>
+        </div>
+      </div>
+    </section>
 
   </div>
 
@@ -1158,6 +1326,28 @@
   </footer>
 
   <script>
+    // Announcement countdown; reaching zero does not publish results.
+    (function () {
+      const root = document.getElementById('award-countdown');
+      const message = document.getElementById('award-message');
+      const target = Date.parse('2026-12-28T15:00:00+07:00');
+      if (!root || !message) return;
+      const fields = ['days','hours','minutes','seconds'].map(key => root.querySelector('[data-count="' + key + '"]'));
+      let interval;
+      function update() {
+        const remaining = Math.max(0, target - Date.now());
+        const total = Math.floor(remaining / 1000);
+        const values = [Math.floor(total / 86400), Math.floor(total / 3600) % 24, Math.floor(total / 60) % 60, total % 60];
+        fields.forEach((field, i) => { field.textContent = String(values[i]).padStart(2, '0'); });
+        if (remaining === 0) {
+          message.textContent = 'Jadwal pengumuman telah tiba. Nantikan hasil resmi yang disahkan dewan juri.';
+          if (interval !== undefined) clearInterval(interval);
+        }
+      }
+      update();
+      if (Date.now() < target) interval = setInterval(update, 1000);
+    })();
+
     // STARFIELD
     (function(){
       const c = document.getElementById('starfield');
