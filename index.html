@@ -910,7 +910,7 @@
 
       <div class="award-hero" aria-labelledby="award-heading">
         <h2 class="award-heading" id="award-heading">Pengumuman Pemenang AXIS 2026</h2>
-        <p class="award-date"><time datetime="2026-12-28T15:00:00+07:00">Senin, 28 Desember 2026 pukul 15.00 WIB</time></p>
+        <p class="award-date"><time datetime="2026-12-28T15:30:00+07:00">Senin, 28 Desember 2026 pukul 15.30 WIB</time></p>
         <div class="count-grid" id="award-countdown" aria-label="Hitung mundur menuju pengumuman" role="timer" aria-live="off">
           <div class="count-cell"><span class="count-value" data-count="days">--</span><span class="count-label">Hari</span></div>
           <div class="count-cell"><span class="count-value" data-count="hours">--</span><span class="count-label">Jam</span></div>
@@ -918,7 +918,7 @@
           <div class="count-cell"><span class="count-value" data-count="seconds">--</span><span class="count-label">Detik</span></div>
         </div>
         <p class="award-note" id="award-message">Nantikan hasil resmi penjurian pada acara pengumuman AXIS 2026.</p>
-        <noscript><p class="award-note">Pengumuman dijadwalkan pada 28 Desember 2026 pukul 15.00 WIB.</p></noscript>
+        <noscript><p class="award-note">Pengumuman dijadwalkan pada 28 Desember 2026 pukul 15.30 WIB.</p></noscript>
       </div>
 
       <div class="closed-status" aria-label="Status pendaftaran dan pengumpulan">
@@ -1213,7 +1213,7 @@
         <div class="tl-item">
           <div class="tl-dot"></div>
           <div class="tl-card">
-            <span class="tl-date">Senin, 28 Desember 2026 pukul 15.00 WIB</span>
+            <span class="tl-date">Senin, 28 Desember 2026 pukul 15.30 WIB</span>
             <div class="tl-title">Pengumuman Pemenang</div>
             <div class="tl-desc">Sesi pengumuman pemenang pada acara puncak perhelatan GALAKSI 2026.</div>
           </div>
@@ -1317,7 +1317,7 @@
     (function () {
       const root = document.getElementById('award-countdown');
       const message = document.getElementById('award-message');
-      const target = Date.parse('2026-12-28T15:00:00+07:00');
+      const target = Date.parse('2026-12-28T15:30:00+07:00');
       if (!root || !message) return;
       const fields = ['days','hours','minutes','seconds'].map(key => root.querySelector('[data-count="' + key + '"]'));
       let interval;
