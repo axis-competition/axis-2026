@@ -856,7 +856,8 @@
     }
     .closed-status span { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--border); border-radius: 999px; padding: .4rem .75rem; background: #111; }
     .closed-status .material-symbols-rounded { font-size: .9rem; }
-    .jury-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .85rem; }
+    .jury-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: .85rem; }
+    .jury-grid > .jury-card { flex: 0 0 calc((100% - 3.4rem) / 5); }
     .jury-card {
       min-width: 0; overflow: hidden; position: relative; border: 1px solid var(--border);
       display: flex; flex-direction: column;
@@ -884,8 +885,9 @@
     .podium-card .material-symbols-rounded { font-size:1.9rem; color:var(--g3); margin-bottom:.5rem; }
     .podium-rank { font:700 clamp(1.2rem,3vw,1.6rem) var(--font-display); margin-bottom:.35rem; }
     .podium-lock { color:var(--g4); font:500 .72rem/1.5 var(--font-mono); letter-spacing:.05em; }
-    @media (max-width: 760px) { .jury-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .jury-copy { min-height: 146px; } }
-    @media (max-width: 420px) { .count-grid { gap: .35rem; } .count-cell { padding: .75rem .1rem; } .jury-grid { gap:.6rem; } .jury-copy { padding:.8rem .55rem; min-height: 148px; } .podium-grid { gap:.45rem; } .podium-card { padding:1rem .3rem; } .podium-lock { font-size:.65rem; } }
+    @media (max-width: 920px) { .jury-grid > .jury-card { flex-basis: calc((100% - 1.7rem) / 3); } }
+    @media (max-width: 760px) { .jury-grid > .jury-card { flex-basis: calc((100% - .85rem) / 2); } .jury-copy { min-height: 146px; } }
+    @media (max-width: 420px) { .count-grid { gap: .35rem; } .count-cell { padding: .75rem .1rem; } .jury-grid { gap:.6rem; } .jury-grid > .jury-card { flex-basis: calc((100% - .6rem) / 2); } .jury-copy { padding:.8rem .55rem; min-height: 148px; } .podium-grid { gap:.45rem; } .podium-card { padding:1rem .3rem; } .podium-lock { font-size:.65rem; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .jury-card { transition: none; } #starfield, #binary-rain { display: none; } }
   </style>
 </head>
@@ -940,7 +942,7 @@
     <!-- MYSTERY JURY PANEL (anonymous placeholders only) -->
     <section class="section" id="dewan-juri" aria-labelledby="jury-heading">
       <h2 class="section-title" id="jury-heading">Meet Our Judges</h2>
-      <p class="section-desc">Empat perspektif keilmuan dan teknologi, satu standar penilaian. Identitas dewan juri akan diperkenalkan melalui pengumuman resmi panitia.</p>
+      <p class="section-desc">Lima perspektif keilmuan dan teknologi, satu standar penilaian. Identitas dewan juri akan diperkenalkan melalui pengumuman resmi panitia.</p>
       <div class="jury-grid">
         <article class="jury-card">
           <div class="jury-portrait" aria-hidden="true">
@@ -979,6 +981,16 @@
           </div>
           <div class="jury-copy">
             <h3 class="jury-role">Cybersecurity &amp; AI Engineering</h3>
+            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+          </div>
+        </article>
+        <article class="jury-card">
+          <div class="jury-portrait" aria-hidden="true">
+            <span class="jury-index">JUDGE / 05</span>
+            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          </div>
+          <div class="jury-copy">
+            <h3 class="jury-role">Software Engineering &amp; Academic Technology</h3>
             <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
           </div>
         </article>
