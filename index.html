@@ -6,7 +6,8 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>AXIS 2026 - Frontend Development Competition</title>
+  <title>AXIS 2026 - Pemenang Frontend Development Competition</title>
+  <meta name="description" content="Hasil AXIS 2026 Frontend Development Competition: Izin Serius, Molly Mau Menang, dan InThisTown. Kenali karya pemenang serta dewan juri.">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -889,6 +890,39 @@
     @media (max-width: 760px) { .jury-grid > .jury-card { flex-basis: calc((100% - .85rem) / 2); } .jury-copy { min-height: 146px; } }
     @media (max-width: 420px) { .count-grid { gap: .35rem; } .count-cell { padding: .75rem .1rem; } .jury-grid { gap:.6rem; } .jury-grid > .jury-card { flex-basis: calc((100% - .6rem) / 2); } .jury-copy { padding:.8rem .55rem; min-height: 148px; } .podium-grid { gap:.45rem; } .podium-card { padding:1rem .3rem; } .podium-lock { font-size:.65rem; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .jury-card { transition: none; } #starfield, #binary-rain { display: none; } }
+
+    /* Published results and judge portraits */
+    .award-hero .award-result { display:inline-flex; align-items:center; gap:.5rem; padding:.45rem .8rem; margin:.1rem auto 1rem; border:1px solid var(--border-hover); border-radius:999px; color:var(--g2); font:500 .72rem var(--font-mono); letter-spacing:.055em; text-transform:uppercase; }
+    .award-result .material-symbols-rounded { font-size:1rem; }
+    .jury-portrait { aspect-ratio:1; background:radial-gradient(ellipse at 50% 38%,#282828 0%,#111 65%,#080808 100%); }
+    .jury-portrait::before { inset:14%; }
+    .jury-initial { font:700 clamp(2.2rem,5vw,3.9rem)/1 var(--font-display); color:var(--g3); letter-spacing:-.06em; }
+    .jury-portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 30%; display:block; }
+    .jury-portrait img[hidden] { display:none; }
+    .jury-copy { grid-template-rows:auto 1fr auto; align-items:start; gap:.65rem; min-height:165px; padding:1rem .75rem; }
+    .jury-role { font-size:clamp(.94rem,1.6vw,1.05rem); max-width:none; }
+    .jury-specialty { font-size:.76rem; line-height:1.6; color:var(--g4); text-wrap:balance; }
+    .jury-source { font:500 .7rem var(--font-mono); color:var(--g4); text-decoration:none; align-self:end; }
+    .jury-source:hover,.jury-source:focus-visible { color:#fff; text-decoration:underline; }
+    .jury-source .material-symbols-rounded { font-size:.8rem; }
+    .podium-grid { align-items:stretch; gap:1rem; }
+    .podium-card { display:flex; flex-direction:column; align-items:center; padding:1.45rem 1.2rem; text-align:center; border-radius:16px; }
+    .podium-first { border-color:rgba(255,255,255,.55); background:linear-gradient(155deg,#242424,#0c0c0c 72%); }
+    .podium-rank { display:flex; gap:.4rem; align-items:center; justify-content:center; font:600 .85rem var(--font-mono); text-transform:uppercase; letter-spacing:.07em; color:var(--g2); margin:0 0 1rem; }
+    .podium-rank .material-symbols-rounded { margin:0; font-size:1.15rem; color:var(--g2); }
+    .podium-campus { display:grid; place-items:center; width:92px; height:92px; border-radius:15px; background:#fff; margin-bottom:1rem; padding:.55rem; }
+    .podium-campus img { display:block; max-width:100%; max-height:100%; object-fit:contain; }
+    .podium-team { font:700 clamp(1.25rem,2.5vw,1.6rem)/1.2 var(--font-display); text-wrap:balance; margin-bottom:.5rem; }
+    .podium-university { color:var(--g3); font-size:.83rem; line-height:1.45; min-height:2.5rem; text-wrap:balance; }
+    .podium-project { width:100%; text-align:left; border-top:1px solid var(--border); padding-top:1rem; margin-top:1.1rem; flex:1; }
+    .podium-category { color:var(--g4); font:500 .63rem/1.5 var(--font-mono); text-transform:uppercase; letter-spacing:.025em; margin-bottom:.45rem; }
+    .podium-project h4 { font:700 1.45rem/1.15 var(--font-display); margin-bottom:.65rem; }
+    .podium-project p:not(.podium-category) { color:var(--g3); font-size:.83rem; line-height:1.65; }
+    .podium-link { display:inline-flex; align-items:center; justify-content:center; gap:.35rem; width:100%; border:1px solid var(--border-hover); border-radius:9px; color:#fff; text-decoration:none; margin-top:1.2rem; padding:.6rem .7rem; font-size:.82rem; font-weight:600; }
+    .podium-link .material-symbols-rounded { font-size:1rem; margin:0; }
+    .podium-link:hover,.podium-link:focus-visible { background:#fff; color:#111; }
+    @media(max-width:680px) { .podium-grid { grid-template-columns:1fr; gap:.85rem; } .podium-card { padding:1.4rem 1.1rem; } .podium-university { min-height:0; } .jury-copy { min-height:156px; } }
+    @media(max-width:420px) { .jury-copy { padding:.8rem .55rem; } .jury-role { font-size:.94rem; } }
   </style>
 </head>
 <body>
@@ -911,16 +945,10 @@
       </div>
 
       <div class="award-hero" aria-labelledby="award-heading">
-        <h2 class="award-heading" id="award-heading">Pengumuman Pemenang AXIS 2026</h2>
-        <p class="award-date"><time datetime="2026-12-28T15:30:00+07:00">Senin, 28 Desember 2026 pukul 15.30 WIB</time></p>
-        <div class="count-grid" id="award-countdown" aria-label="Hitung mundur menuju pengumuman" role="timer" aria-live="off">
-          <div class="count-cell"><span class="count-value" data-count="days">--</span><span class="count-label">Hari</span></div>
-          <div class="count-cell"><span class="count-value" data-count="hours">--</span><span class="count-label">Jam</span></div>
-          <div class="count-cell"><span class="count-value" data-count="minutes">--</span><span class="count-label">Menit</span></div>
-          <div class="count-cell"><span class="count-value" data-count="seconds">--</span><span class="count-label">Detik</span></div>
-        </div>
-        <p class="award-note" id="award-message">Nantikan hasil resmi penjurian pada acara pengumuman AXIS 2026.</p>
-        <noscript><p class="award-note">Pengumuman dijadwalkan pada 28 Desember 2026 pukul 15.30 WIB.</p></noscript>
+        <div class="award-result"><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> Kompetisi telah selesai</div>
+        <h2 class="award-heading" id="award-heading">Hasil AXIS 2026</h2>
+        <p class="award-date"><time datetime="2026-12-28">Senin, 28 Desember 2026</time></p>
+        <p class="award-note">Selamat kepada seluruh pemenang. Terima kasih kepada 45 tim yang telah menjadi bagian dari AXIS 2026.</p>
       </div>
 
       <div class="closed-status" aria-label="Status pendaftaran dan pengumpulan">
@@ -928,7 +956,7 @@
         <span><span class="material-symbols-rounded" aria-hidden="true">lock</span> Pengumpulan karya ditutup</span>
       </div>
       <div class="hero-buttons">
-        <a href="#pengumuman" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span> Menuju Pengumuman</a>
+        <a href="#pengumuman" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span> Lihat Pemenang</a>
         <a href="#dewan-juri" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">groups</span> Dewan Juri</a>
         <a href="./guidebook.html" class="btn btn-ghost">
           <span class="material-symbols-rounded">menu_book</span> Baca Guidebook
@@ -939,59 +967,96 @@
       </div>
     </header>
 
-    <!-- MYSTERY JURY PANEL (anonymous placeholders only) -->
+    <!-- WINNERS -->
+    <section class="section" id="pengumuman" aria-labelledby="winners-heading">
+      <h2 class="section-title" id="winners-heading">Pemenang AXIS 2026</h2>
+      <p class="section-desc">Frontend Development Competition. Selamat kepada tiga tim pemenang AXIS 2026.</p>
+      <div class="podium-grid">
+        <article class="podium-card podium-first">
+          <div class="podium-rank"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span>Juara I</div>
+          <div class="podium-campus"><img src="assets/logos/unesa.png" alt="" width="76" height="76" loading="lazy"></div>
+          <h3 class="podium-team">Izin Serius</h3>
+          <p class="podium-university">Universitas Negeri Surabaya</p>
+          <div class="podium-project"><p class="podium-category">Collaborative Digital Enterprise Platform</p><h4>Bloomora</h4><p>Platform kolaborasi dan manajemen proyek berbasis gamifikasi. Tim membagi tugas, memantau progres, dan menyelesaikan misi untuk membangun kapal virtual bersama.</p></div>
+          <a class="podium-link" href="https://bloomora.gdg.my.id/" target="_blank" rel="noopener noreferrer">Lihat karya <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
+        </article>
+        <article class="podium-card">
+          <div class="podium-rank"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span>Juara II</div>
+          <div class="podium-campus"><img src="assets/logos/ukwms.png" alt="" width="76" height="76" loading="lazy"></div>
+          <h3 class="podium-team">Molly Mau Menang</h3>
+          <p class="podium-university">Universitas Katolik Widya Mandala Surabaya</p>
+          <div class="podium-project"><p class="podium-category">Business &amp; Enterprise Digitalization</p><h4>MaisonGrid</h4><p>Aplikasi manajemen restoran dengan denah 3D interaktif, yang menyatukan pemesanan, dapur, kasir, persediaan, keuangan, dan reservasi meja.</p></div>
+          <a class="podium-link" href="https://maisongrid.vercel.app/" target="_blank" rel="noopener noreferrer">Lihat karya <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
+        </article>
+        <article class="podium-card">
+          <div class="podium-rank"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span>Juara III</div>
+          <div class="podium-campus"><img src="assets/logos/binus.png" alt="" width="76" height="76" loading="lazy"></div>
+          <h3 class="podium-team">InThisTown</h3>
+          <p class="podium-university">Universitas Bina Nusantara</p>
+          <div class="podium-project"><p class="podium-category">Organizational Management &amp; Governance</p><h4>Gatra</h4><p>Sistem manajemen operator alat berat untuk absensi, pemeriksaan kondisi alat, pelaporan kerusakan, perizinan, penjadwalan, dan penggajian.</p></div>
+          <a class="podium-link" href="https://gatra-app.vercel.app/" target="_blank" rel="noopener noreferrer">Lihat karya <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- DEWAN JURI -->
     <section class="section" id="dewan-juri" aria-labelledby="jury-heading">
-      <h2 class="section-title" id="jury-heading">Meet Our Judges</h2>
-      <p class="section-desc">Lima perspektif keilmuan dan teknologi, satu standar penilaian. Identitas dewan juri akan diperkenalkan melalui pengumuman resmi panitia.</p>
+      <h2 class="section-title" id="jury-heading">Dewan Juri</h2>
+      <p class="section-desc">Terima kasih kepada seluruh dewan juri atas waktu, evaluasi, dan kontribusinya dalam penyelenggaraan AXIS 2026.</p>
       <div class="jury-grid">
         <article class="jury-card">
-          <div class="jury-portrait" aria-hidden="true">
-            <span class="jury-index">JUDGE / 01</span>
-            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          <div class="jury-portrait">
+            <span class="jury-initial" aria-hidden="true">Z</span>
+            <img src="https://sif.uin-suska.ac.id/wp-content/uploads/2023/11/Zarnelly.jpg" alt="Foto Zarnelly, S.Kom., M.Sc." loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
           </div>
           <div class="jury-copy">
-            <h3 class="jury-role">Information Systems &amp; IT Management</h3>
-            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+            <h3 class="jury-role">Zarnelly, S.Kom., M.Sc.</h3>
+            <p class="jury-specialty">Information Systems &amp; IT Management</p>
+            <a class="jury-source" href="https://sif.uin-suska.ac.id/zarnelly/" target="_blank" rel="noopener noreferrer">Sumber foto <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait" aria-hidden="true">
-            <span class="jury-index">JUDGE / 02</span>
-            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          <div class="jury-portrait">
+            <span class="jury-initial" aria-hidden="true">PC</span>
+            
           </div>
           <div class="jury-copy">
-            <h3 class="jury-role">Artificial Intelligence &amp; Data Science</h3>
-            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+            <h3 class="jury-role">Putri Cholidhazia, S.T., M.Kom.</h3>
+            <p class="jury-specialty">Information Systems &amp; Computational Thinking</p>
+            <a class="jury-source" href="https://sif.uin-suska.ac.id/category/putri-cholidhazia/" target="_blank" rel="noopener noreferrer">Profil <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait" aria-hidden="true">
-            <span class="jury-index">JUDGE / 03</span>
-            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          <div class="jury-portrait">
+            <span class="jury-initial" aria-hidden="true">DH</span>
+            <img src="https://daniharmade.vercel.app/src/img/dani.JPG" alt="Foto Dani Harmade, S.Kom." loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
           </div>
           <div class="jury-copy">
-            <h3 class="jury-role">SQA &amp; SWE<br>Business Process Focus</h3>
-            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+            <h3 class="jury-role">Dani Harmade, S.Kom.</h3>
+            <p class="jury-specialty">Software Quality Assurance &amp; Business Process</p>
+            <a class="jury-source" href="https://daniharmade.vercel.app/" target="_blank" rel="noopener noreferrer">Sumber foto <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait" aria-hidden="true">
-            <span class="jury-index">JUDGE / 04</span>
-            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          <div class="jury-portrait">
+            <span class="jury-initial" aria-hidden="true">FA</span>
+            <img src="https://raw.githubusercontent.com/Fhazar-Aqyla/sadar-finance/main/landing-page/public/images/users/farrel.png" alt="Foto Farrel Al Faqih Ekatama, S.Kom." loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
           </div>
           <div class="jury-copy">
-            <h3 class="jury-role">Cybersecurity &amp; AI Engineering</h3>
-            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+            <h3 class="jury-role">Farrel Al Faqih Ekatama, S.Kom.</h3>
+            <p class="jury-specialty">Information Security &amp; Software Development</p>
+            <a class="jury-source" href="https://github.com/Fhazar-Aqyla/sadar-finance/blob/main/landing-page/public/images/users/farrel.png" target="_blank" rel="noopener noreferrer">Sumber foto <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait" aria-hidden="true">
-            <span class="jury-index">JUDGE / 05</span>
-            <svg viewBox="0 0 180 160" focusable="false"><circle cx="90" cy="52" r="34" fill="currentColor"/><path d="M19 160v-10c0-37 31-60 71-60s71 23 71 60v10z" fill="currentColor"/></svg>
+          <div class="jury-portrait">
+            <span class="jury-initial" aria-hidden="true">JO</span>
+            
           </div>
           <div class="jury-copy">
-            <h3 class="jury-role">Software Engineering &amp; Academic Technology</h3>
-            <div class="jury-reveal"><span class="material-symbols-rounded" aria-hidden="true">lock</span> Identity to be revealed</div>
+            <h3 class="jury-role">Jepi Okta Mipa, S.Kom.</h3>
+            <p class="jury-specialty">Software Engineering &amp; Academic Technology</p>
+            <a class="jury-source" href="https://github.com/jefyokta" target="_blank" rel="noopener noreferrer">Profil <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
       </div>
@@ -1299,21 +1364,14 @@
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section" id="pengumuman" aria-labelledby="winners-heading">
-      <h2 class="section-title" id="winners-heading">The Winners</h2>
-      <p class="section-desc">Hasil resmi akan diumumkan setelah penetapan oleh dewan juri.</p>
-      <div class="podium-grid">
-        <article class="podium-card"><span class="material-symbols-rounded" aria-hidden="true">lock</span><h3 class="podium-rank">Juara I</h3><p class="podium-lock">TO BE ANNOUNCED</p></article>
-        <article class="podium-card"><span class="material-symbols-rounded" aria-hidden="true">lock</span><h3 class="podium-rank">Juara II</h3><p class="podium-lock">TO BE ANNOUNCED</p></article>
-        <article class="podium-card"><span class="material-symbols-rounded" aria-hidden="true">lock</span><h3 class="podium-rank">Juara III</h3><p class="podium-lock">TO BE ANNOUNCED</p></article>
-      </div>
+    <!-- PENUTUP -->
+    <section class="section" id="penutup" aria-label="Terima kasih">
       <div class="cta-card">
-        <div class="cta-title">See You at the Awarding.</div>
-        <p class="cta-desc">Terima kasih kepada seluruh peserta AXIS 2026. Nantikan pengumuman hasil kompetisi pada 28 Desember 2026.</p>
+        <div class="cta-title">Terima Kasih, AXIS 2026.</div>
+        <p class="cta-desc">Segenap panitia mengucapkan terima kasih kepada para peserta, dewan juri, dan seluruh pihak yang telah berpartisipasi. Mohon maaf atas segala kekurangan selama pelaksanaan kompetisi.</p>
         <div class="hero-buttons">
-          <a href="./guidebook.html" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">menu_book</span> Panduan Lengkap</a>
-          <a href="https://wa.me/6285181079659" target="_blank" rel="noopener noreferrer" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">chat</span> WhatsApp Panitia</a>
+          <a href="./guidebook.html" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">menu_book</span> Guidebook</a>
+          <a href="mailto:axis@server-si.tech" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">mail</span> Email Panitia</a>
         </div>
       </div>
     </section>
@@ -1325,28 +1383,6 @@
   </footer>
 
   <script>
-    // Announcement countdown; reaching zero does not publish results.
-    (function () {
-      const root = document.getElementById('award-countdown');
-      const message = document.getElementById('award-message');
-      const target = Date.parse('2026-12-28T15:30:00+07:00');
-      if (!root || !message) return;
-      const fields = ['days','hours','minutes','seconds'].map(key => root.querySelector('[data-count="' + key + '"]'));
-      let interval;
-      function update() {
-        const remaining = Math.max(0, target - Date.now());
-        const total = Math.floor(remaining / 1000);
-        const values = [Math.floor(total / 86400), Math.floor(total / 3600) % 24, Math.floor(total / 60) % 60, total % 60];
-        fields.forEach((field, i) => { field.textContent = String(values[i]).padStart(2, '0'); });
-        if (remaining === 0) {
-          message.textContent = 'Jadwal pengumuman telah tiba. Nantikan hasil resmi yang disahkan dewan juri.';
-          if (interval !== undefined) clearInterval(interval);
-        }
-      }
-      update();
-      if (Date.now() < target) interval = setInterval(update, 1000);
-    })();
-
     // STARFIELD
     (function(){
       const c = document.getElementById('starfield');
