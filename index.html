@@ -858,7 +858,7 @@
     .closed-status span { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--border); border-radius: 999px; padding: .4rem .75rem; background: #111; }
     .closed-status .material-symbols-rounded { font-size: .9rem; }
     .jury-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: .85rem; }
-    .jury-grid > .jury-card { flex: 0 0 calc((100% - 3.4rem) / 5); }
+    .jury-grid > .jury-card { flex: 0 0 calc((100% - 1.7rem) / 3); }
     .jury-card {
       min-width: 0; overflow: hidden; position: relative; border: 1px solid var(--border);
       display: flex; flex-direction: column;
@@ -866,21 +866,8 @@
       transition: border-color .2s ease, transform .2s ease;
     }
     .jury-card:hover { border-color: var(--border-hover); transform: translateY(-3px); }
-    .jury-portrait {
-      position: relative; aspect-ratio: 1.05; isolation: isolate; overflow: hidden; display: grid; place-items: center;
-      background: radial-gradient(ellipse at 50% 38%,#363636 0%,#141414 54%,#080808 100%);
-      border-bottom: 1px solid var(--border);
-    }
-    .jury-portrait::before {
-      content: ''; position: absolute; inset: 10%; z-index: -1;
-      border: 1px solid rgba(255,255,255,.08); border-radius: 50%;
-    }
-    .jury-portrait svg { width: 70%; height: 82%; color: #090909; filter: drop-shadow(0 0 18px #515151); }
-    .jury-index { position: absolute; top: .8rem; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: .3rem .65rem; border: 1px solid rgba(255,255,255,.13); border-radius: 999px; background: rgba(8,8,8,.7); font: 500 .7rem var(--font-mono); color: var(--g3); letter-spacing: .1em; }
     .jury-copy { flex: 1; display: grid; grid-template-rows: 1fr auto; justify-items: center; align-items: center; gap: .9rem; min-height: 150px; padding: 1.1rem .8rem; text-align: center; }
     .jury-role { font: 600 clamp(.95rem, 2vw, 1.1rem)/1.35 var(--font-display); color: #fff; text-align: center; text-wrap: balance; overflow-wrap: anywhere; margin: 0; max-width: 22ch; }
-    .jury-reveal { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; color: var(--g4); font: 500 .63rem/1.5 var(--font-mono); text-align: center; text-transform: uppercase; letter-spacing: .04em; }
-    .jury-reveal .material-symbols-rounded { font-size: .95rem; }
     .podium-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.85rem; }
     .podium-card { text-align:center; min-width:0; padding:1.6rem .9rem; border:1px solid var(--border); border-radius:14px; background:linear-gradient(160deg,#171717,#080808); }
     .podium-card .material-symbols-rounded { font-size:1.9rem; color:var(--g3); margin-bottom:.5rem; }
@@ -891,20 +878,12 @@
     @media (max-width: 420px) { .count-grid { gap: .35rem; } .count-cell { padding: .75rem .1rem; } .jury-grid { gap:.6rem; } .jury-grid > .jury-card { flex-basis: calc((100% - .6rem) / 2); } .jury-copy { padding:.8rem .55rem; min-height: 148px; } .podium-grid { gap:.45rem; } .podium-card { padding:1rem .3rem; } .podium-lock { font-size:.65rem; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .jury-card { transition: none; } #starfield, #binary-rain { display: none; } }
 
-    /* Published results and judge portraits */
+    /* Published results and judge roster */
     .award-hero .award-result { display:inline-flex; align-items:center; gap:.5rem; padding:.45rem .8rem; margin:.1rem auto 1rem; border:1px solid var(--border-hover); border-radius:999px; color:var(--g2); font:500 .72rem var(--font-mono); letter-spacing:.055em; text-transform:uppercase; }
     .award-result .material-symbols-rounded { font-size:1rem; }
-    .jury-portrait { aspect-ratio:1; background:radial-gradient(ellipse at 50% 38%,#282828 0%,#111 65%,#080808 100%); }
-    .jury-portrait::before { inset:14%; }
-    .jury-initial { font:700 clamp(2.2rem,5vw,3.9rem)/1 var(--font-display); color:var(--g3); letter-spacing:-.06em; }
-    .jury-portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 30%; display:block; }
-    .jury-portrait img[hidden] { display:none; }
-    .jury-copy { grid-template-rows:auto 1fr auto; align-items:start; gap:.65rem; min-height:165px; padding:1rem .75rem; }
+    .jury-copy { display:flex; flex-direction:column; justify-content:center; align-items:center; gap:.65rem; min-height:125px; padding:1.25rem 1rem; }
     .jury-role { font-size:clamp(.94rem,1.6vw,1.05rem); max-width:none; }
     .jury-specialty { font-size:.76rem; line-height:1.6; color:var(--g4); text-wrap:balance; }
-    .jury-source { font:500 .7rem var(--font-mono); color:var(--g4); text-decoration:none; align-self:end; }
-    .jury-source:hover,.jury-source:focus-visible { color:#fff; text-decoration:underline; }
-    .jury-source .material-symbols-rounded { font-size:.8rem; }
     .podium-grid { align-items:stretch; gap:1rem; }
     .podium-card { display:flex; flex-direction:column; align-items:center; padding:1.45rem 1.2rem; text-align:center; border-radius:16px; }
     .podium-first { border-color:rgba(255,255,255,.55); background:linear-gradient(155deg,#242424,#0c0c0c 72%); }
@@ -921,8 +900,8 @@
     .podium-link { display:inline-flex; align-items:center; justify-content:center; gap:.35rem; width:100%; border:1px solid var(--border-hover); border-radius:9px; color:#fff; text-decoration:none; margin-top:1.2rem; padding:.6rem .7rem; font-size:.82rem; font-weight:600; }
     .podium-link .material-symbols-rounded { font-size:1rem; margin:0; }
     .podium-link:hover,.podium-link:focus-visible { background:#fff; color:#111; }
-    @media(max-width:680px) { .podium-grid { grid-template-columns:1fr; gap:.85rem; } .podium-card { padding:1.4rem 1.1rem; } .podium-university { min-height:0; } .jury-copy { min-height:156px; } }
-    @media(max-width:420px) { .jury-copy { padding:.8rem .55rem; } .jury-role { font-size:.94rem; } }
+    @media(max-width:680px) { .podium-grid { grid-template-columns:1fr; gap:.85rem; } .podium-card { padding:1.4rem 1.1rem; } .podium-university { min-height:0; } .jury-copy { min-height:125px; } }
+    @media(max-width:420px) { .jury-grid > .jury-card { flex-basis:100%; } .jury-copy { min-height:0; padding:1.1rem .9rem; } .jury-role { font-size:1rem; } }
   </style>
 </head>
 <body>
@@ -1005,58 +984,33 @@
       <p class="section-desc">Terima kasih kepada seluruh dewan juri atas waktu, evaluasi, dan kontribusinya dalam penyelenggaraan AXIS 2026.</p>
       <div class="jury-grid">
         <article class="jury-card">
-          <div class="jury-portrait">
-            <span class="jury-initial" aria-hidden="true">Z</span>
-            <img src="https://sif.uin-suska.ac.id/wp-content/uploads/2023/11/Zarnelly.jpg" alt="Foto Zarnelly, S.Kom., M.Sc." loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
-          </div>
           <div class="jury-copy">
             <h3 class="jury-role">Zarnelly, S.Kom., M.Sc.</h3>
             <p class="jury-specialty">Information Systems &amp; IT Management</p>
-            <a class="jury-source" href="https://sif.uin-suska.ac.id/zarnelly/" target="_blank" rel="noopener noreferrer">Sumber foto <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait">
-            <span class="jury-initial" aria-hidden="true">PC</span>
-            
-          </div>
           <div class="jury-copy">
             <h3 class="jury-role">Putri Cholidhazia, S.T., M.Kom.</h3>
             <p class="jury-specialty">Information Systems &amp; Computational Thinking</p>
-            <a class="jury-source" href="https://sif.uin-suska.ac.id/category/putri-cholidhazia/" target="_blank" rel="noopener noreferrer">Profil <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait">
-            <span class="jury-initial" aria-hidden="true">DH</span>
-            <img src="https://daniharmade.vercel.app/src/img/dani.JPG" alt="Foto Dani Harmade, S.Kom." loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
-          </div>
           <div class="jury-copy">
             <h3 class="jury-role">Dani Harmade, S.Kom.</h3>
             <p class="jury-specialty">Software Quality Assurance &amp; Business Process</p>
-            <a class="jury-source" href="https://daniharmade.vercel.app/" target="_blank" rel="noopener noreferrer">Sumber foto <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait">
-            <span class="jury-initial" aria-hidden="true">FA</span>
-            <img src="https://raw.githubusercontent.com/Fhazar-Aqyla/sadar-finance/main/landing-page/public/images/users/farrel.png" alt="Foto Farrel Al Faqih Ekatama, S.Kom." loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
-          </div>
           <div class="jury-copy">
             <h3 class="jury-role">Farrel Al Faqih Ekatama, S.Kom.</h3>
             <p class="jury-specialty">Information Security &amp; Software Development</p>
-            <a class="jury-source" href="https://github.com/Fhazar-Aqyla/sadar-finance/blob/main/landing-page/public/images/users/farrel.png" target="_blank" rel="noopener noreferrer">Sumber foto <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
         <article class="jury-card">
-          <div class="jury-portrait">
-            <span class="jury-initial" aria-hidden="true">JO</span>
-            
-          </div>
           <div class="jury-copy">
             <h3 class="jury-role">Jepi Okta Mipa, S.Kom.</h3>
             <p class="jury-specialty">Software Engineering &amp; Academic Technology</p>
-            <a class="jury-source" href="https://github.com/jefyokta" target="_blank" rel="noopener noreferrer">Profil <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
           </div>
         </article>
       </div>
