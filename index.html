@@ -946,6 +946,15 @@
     .axis-audit-contact { text-align:center; padding:1.2rem; border:1px solid var(--border); border-radius:16px; }
     .axis-audit-contact h3 { text-align:center; }
     @media(max-width:640px) { .axis-audit-stats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; } .axis-audit-panel { padding:1rem .8rem; } .axis-rubric-grid { grid-template-columns:1fr; } .axis-audit-table th,.axis-audit-table td { padding:.6rem .5rem; } .axis-audit-table { font-size:.76rem; } .axis-audit-table thead th { font-size:.68rem; } .axis-vote-track { display:none; } .axis-audit-description,.axis-audit-note p { font-size:.82rem; } }
+
+    /* Official ceremony video */
+    #dokumentasi { scroll-margin-top:1rem; }
+    .axis-film { max-width:860px; margin:0 auto; }
+    .axis-film-player { position:relative; aspect-ratio:16/9; width:100%; overflow:hidden; background:#080808; border:1px solid var(--border-hover); border-radius:16px; }
+    .axis-film-player iframe { display:block; width:100%; height:100%; border:0; }
+    .axis-film-actions { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.75rem; margin-top:1rem; }
+    .axis-film-actions .btn { max-width:100%; }
+    @media(max-width:480px) { .axis-film-player { border-radius:10px; } .axis-film-actions .btn { width:100%; justify-content:center; } }
   </style>
 </head>
 <body>
@@ -982,6 +991,7 @@
         <a href="#pengumuman" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span> Lihat Pemenang</a>
         <a href="#transparansi" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">analytics</span> Transparansi Penjurian</a>
         <a href="#dewan-juri" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">groups</span> Dewan Juri</a>
+        <a href="#dokumentasi" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">play_circle</span> Dokumentasi</a>
         <a href="./guidebook.html" class="btn btn-ghost">
           <span class="material-symbols-rounded">menu_book</span> Baca Guidebook
         </a>
@@ -1020,6 +1030,21 @@
       </div>
     </section>
 
+
+
+    <!-- DOKUMENTASI -->
+    <section class="section" id="dokumentasi" aria-labelledby="dokumentasi-heading">
+      <h2 class="section-title" id="dokumentasi-heading">Dokumentasi AXIS 2026</h2>
+      <p class="section-desc">Kilasan perjalanan kompetisi, proses penjurian, dan pengumuman pemenang AXIS 2026.</p>
+      <div class="axis-film">
+        <div class="axis-film-player">
+          <iframe src="https://drive.google.com/file/d/1Q7qo5xXdND5BWXcFL9moaaAy5cs0geGi/preview" title="Video dokumentasi resmi AXIS 2026" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="axis-film-actions">
+          <a href="https://drive.google.com/file/d/1Q7qo5xXdND5BWXcFL9moaaAy5cs0geGi/view?usp=drivesdk" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span class="material-symbols-rounded" aria-hidden="true">open_in_new</span> Buka Video di Google Drive</a>
+        </div>
+      </div>
+    </section>
 
     <!-- TRANSPARANSI PENJURIAN -->
     <section class="section" id="transparansi" aria-labelledby="transparency-heading">
