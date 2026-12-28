@@ -1,177 +1,79 @@
 <div align="center">
 
 <a href="https://axis-competition.github.io/axis-2026/">
-  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS. Application eXcellence in Information Systems" width="100%">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS | Application eXcellence in Information Systems" width="100%">
 </a>
 
-<br/><br/>
+# AXIS 2026
 
-<a href="https://axis-competition.github.io/axis-2026/">
-  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-status.svg?v=2" alt="AXIS 2026 Live Status - Masa Penjurian" width="100%">
-</a>
+**Frontend Development Competition**
 
-<br/><br/>
+[Website Resmi](https://axis-competition.github.io/axis-2026/) &nbsp;&nbsp; [Hasil Kompetisi](https://axis-competition.github.io/axis-2026/#pengumuman) &nbsp;&nbsp; [Guidebook](./GUIDEBOOK.md)
 
-[![Status](https://img.shields.io/badge/Status-Masa_Penjurian-f59e0b?style=for-the-badge&logo=github&logoColor=white)](https://axis-competition.github.io/axis-2026/)
-[![Peserta](https://img.shields.io/badge/Peserta-45_Tim_%C2%B7_16_Kampus-171717?style=for-the-badge&logo=academia&logoColor=white)](https://axis-competition.github.io/axis-2026/)
-[![Website](https://img.shields.io/badge/Website-axis--2026-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://axis-competition.github.io/axis-2026/)
-[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-262626?style=for-the-badge&logo=gitbook&logoColor=white)](https://axis-competition.github.io/axis-2026/guidebook.html)
-
-<br>
-
-> **Tema Resmi:**  
-> *"Empowering Organizations & Digital Enterprises through Innovative and User-Centered Web Interfaces"*
-
-<br>
-
-[🌐 **Website Resmi**](https://axis-competition.github.io/axis-2026/) &nbsp;•&nbsp; 
-[📖 **Buku Panduan (Web)**](https://axis-competition.github.io/axis-2026/guidebook.html) &nbsp;•&nbsp; 
-[📘 **Buku Panduan (Markdown)**](./GUIDEBOOK.md) &nbsp;•&nbsp; 
-[📦 **Template Submisi**](https://github.com/axis-competition/submission-template) &nbsp;•&nbsp; 
-[💬 **WhatsApp Panitia**](https://wa.me/6285181079659)
+`BATCH 1 TELAH SELESAI`
 
 </div>
 
----
+## Tentang repositori
 
-> [!NOTE]
-> **Status Kompetisi — Masa Penjurian (26–27 Desember 2026):** Pendaftaran dan pengumpulan karya telah resmi ditutup (25 Desember 2026, 23.59 WIB) dengan **45 tim** dari **16 perguruan tinggi** lintas **5 pulau Nusantara**. Mohon pastikan website *live* dan repositori GitHub tim tetap aktif selama proses penilaian. Pengumuman pemenang: **Senin, 28 Desember 2026** pada acara puncak **GALAKSI 2026**.
+Repositori ini memuat kode sumber website publik, buku panduan, aset visual, dan dokumentasi resmi AXIS 2026, kompetisi pengembangan frontend dalam rangkaian GALAKSI 2026.
 
-## 📌 Tautan Penting Kegiatan
+**Tema:** Empowering Organizations & Digital Enterprises through Innovative and User-Centered Web Interfaces.
 
-| Kebutuhan | Tautan Akses Langsung | Keterangan |
-| :--- | :--- | :--- |
-| 🌐 **Landing Page Kompetisi** | [axis-competition.github.io/axis-2026](https://axis-competition.github.io/axis-2026/) | Portal utama interaktif AXIS 2026 |
-| 📖 **Web Guidebook Resmi** | [axis-competition.github.io/axis-2026/guidebook.html](https://axis-competition.github.io/axis-2026/guidebook.html) | Panduan lengkap (siap cetak PDF / `Ctrl+P`) |
-| 📝 **Form Pendaftaran** | [forms.gle/5QWPv4pqVaXKXz3i7](https://forms.gle/5QWPv4pqVaXKXz3i7) | *(Ditutup — 25 Desember 2026)* |
-| 📤 **Form Pengumpulan Karya** | [forms.gle/z6LmuzqaYRqVUZaNA](https://forms.gle/z6LmuzqaYRqVUZaNA) | *(Ditutup — 25 Desember 2026, 23.59 WIB)* |
-| 📦 **Template Repositori** | [github.com/axis-competition/submission-template](https://github.com/axis-competition/submission-template) | Template resmi struktur folder & README karya peserta |
-| 💬 **Layanan Informasi (WA)** | [+62 851-8107-9659](https://wa.me/6285181079659) | Narahubung resmi panitia pelaksana |
+| Tim terdaftar | Perguruan tinggi | Pulau Nusantara |
+| :---: | :---: | :---: |
+| 45 | 16 | 5 |
 
----
+## Hasil kompetisi
 
-## 💡 Sekilas Tentang AXIS 2026
+| Peringkat | Tim | Perguruan tinggi | Karya |
+| :---: | :--- | :--- | :--- |
+| Juara I | Izin Serius | Universitas Negeri Surabaya | [Bloomora](https://bloomora.gdg.my.id/) |
+| Juara II | Molly Mau Menang | Universitas Katolik Widya Mandala Surabaya | [MaisonGrid](https://maisongrid.vercel.app/) |
+| Juara III | InThisTown | Universitas Bina Nusantara | [Gatra](https://gatra-app.vercel.app/) |
 
-**AXIS 2026** *(Application eXcellence in Information Systems)* merupakan cabang kompetisi rekayasa aplikasi web berskala nasional dalam perhelatan akbar **GALAKSI 2026**.
+[Dokumentasi video](https://axis-competition.github.io/axis-2026/#dokumentasi) &nbsp;&nbsp; [Transparansi penjurian](https://axis-competition.github.io/axis-2026/#transparansi) &nbsp;&nbsp; [Dewan juri](https://axis-competition.github.io/axis-2026/#dewan-juri)
 
-Kompetisi ini menantang mahasiswa untuk membangun solusi sistem informasi berbasis web yang tangguh (*resilient*), berorientasi pada pemecahan masalah riil di dunia industri maupun tata kelola organisasi, serta memiliki standar arsitektur perangkat lunak yang andal.
+## Struktur repositori
 
-### Aspek Kunci Kompetisi:
-1. **Analisis Kebutuhan**: Ketajaman identifikasi masalah operasional dan perumusan fitur komputasional yang relevan.
-2. **Perancangan antarmuka**: Kesesuaian kebutuhan pengguna, alur navigasi, dan rancangan layar.
-3. **Implementasi frontend**: Keberhasilan alur utama, respons interaksi, validasi, dan kerapian kode.
-
----
-
-## 👥 Ketentuan Tim Peserta
-
-| Aspek | Rincian Ketentuan |
+| Berkas atau direktori | Fungsi |
 | :--- | :--- |
-| **Sasaran Peserta** | Mahasiswa aktif jenjang Sarjana (S1) PTN/PTS se-Indonesia (semua jurusan/program studi) |
-| **Komposisi Tim** | **2 sampai 4 orang** dari perguruan tinggi yang sama (diperbolehkan lintas jurusan & angkatan) |
-| **Peran Tim** | Satu orang anggota ditunjuk sebagai **Ketua Tim** |
-| **Batasan Partisipasi** | 1 mahasiswa hanya terdaftar dalam 1 tim; 1 tim hanya boleh mengajukan 1 karya |
-| **Biaya Pendaftaran** | **Rp50.000,-** per tim |
-| **Orisinalitas** | Karya wajib orisinal, bukan hasil plagiasi, dan belum pernah memenangkan kompetisi serupa |
+| [index.html](./index.html) | Halaman utama, hasil kompetisi, dokumentasi, dan transparansi penjurian. |
+| [guidebook.html](./guidebook.html) | Buku panduan dalam format web. |
+| [GUIDEBOOK.md](./GUIDEBOOK.md) | Buku panduan lengkap dalam format Markdown. |
+| [assets/](./assets/) | Logo, gambar, dan aset dokumentasi website. |
 
----
+## Menjalankan website secara lokal
 
-## 🎯 Kategori Studi Kasus
+Website menggunakan HTML, CSS, dan JavaScript serta dapat dijalankan melalui server statis.
 
-Peserta wajib memilih salah satu dari 3 (tiga) lintasan studi kasus berikut:
-
-| Kategori | Tema Lintasan | Ruang Lingkup & Contoh Solusi |
-| :---: | :--- | :--- |
-| **A** | **Business & Enterprise Digitalization** | Digitalisasi proses bisnis komersial: katalog barang, pencatatan transaksi pembelian/penjualan, integrasi stok persediaan, dan laporan operasional terpadu. |
-| **B** | **Organizational Management & Governance** | Tata kelola administrasi internal/publik: portal pengajuan surat/layanan, verifikasi dokumen, alur persetujuan berjenjang (*approval flow*), dan pelacakan status permohonan transparan. |
-| **C** | **Collaborative Digital Enterprise Platform** | Platform kerja kolaboratif tim: pembagian penugasan (*task assignment*), pemantauan progres proyek (*progress tracking*), dan ringkasan aktivitas tim. |
-
----
-
-## ⚙️ Ketentuan Teknologi & Standar Minimum
-
-```
-Data contoh dapat disediakan melalui JSON lokal, penyimpanan browser, atau API.
-
-
-└── Frontend : HTML5, CSS3, JavaScript (Bebas: Tailwind CSS, Bootstrap, Vue, React, dll)
+```bash
+git clone https://github.com/axis-competition/axis-2026.git
+cd axis-2026
+python3 -m http.server 8000
 ```
 
-### Standar Wajib Aplikasi:
-- 🌐 **Live Deployment**: Website aktif pada URL publik (hosting/VPS/PaaS gratis/berbayar) selama masa penjurian.
-- ⚙️ **Fungsionalitas Nyata**: Seluruh fitur utama berjalan dari hulu ke hilir (bukan sekadar prototipe UI statis).
-- 📱 **Responsif Lintas Perangkat**: Antarmuka nyaman diakses dan adaptif pada resolusi desktop maupun smartphone.
-- Pengguna dapat menyelesaikan alur utama dengan data contoh.
-- Navigasi dapat digunakan dengan papan ketik dan fokus terlihat.
-- Formulir menampilkan pesan validasi dan umpan balik yang jelas.
+Buka `http://localhost:8000`. Versi publik ditayangkan melalui GitHub Pages.
 
----
+## Arsip penyelenggaraan
 
-## 📦 Berkas Pengumpulan Karya
+| Tahap | Tanggal | Status |
+| :--- | :--- | :--- |
+| Publikasi | 20 November 2026 | Selesai |
+| Pendaftaran dan pengumpulan karya | 20 November hingga 25 Desember 2026 | Ditutup |
+| Penjurian | 26 hingga 28 Desember 2026 | Selesai |
+| Rapat pleno dan pengumuman pemenang | 28 Desember 2026 | Selesai |
 
-Saat batas akhir submisi, setiap tim wajib mengumpulkan **3 (tiga) berkas luaran**:
+Ketentuan peserta, kategori studi kasus, persyaratan karya, dan rubrik resmi tetap tercantum dalam [Guidebook AXIS 2026](https://axis-competition.github.io/axis-2026/guidebook.html). Repositori ini tidak lagi menerima pendaftaran atau pengumpulan karya Batch 1.
 
-1. **📄 Dokumen Ringkasan Karya (PDF 3 sampai 5 Halaman)**
-   - Mengikuti panduan format pada [Lampiran A GUIDEBOOK.md](./GUIDEBOOK.md#lampiran-a-rancangan-struktur-dokumen-ringkasan).
-   - Identitas tim, masalah, target pengguna, alur interaksi, rancangan layar, teknologi, dan tangkapan layar hasil implementasi.
+## Sumber daya dan kontak
 
-2. **🌐 Tautan Live Deployment & Repositori GitHub**
-   - **Tautan Live Web**: URL website aktif yang siap diuji fungsionalitasnya oleh dewan juri.
-   - **Tautan Repositori GitHub**: Repositori kode publik yang dibuat menggunakan template resmi [submission-template](https://github.com/axis-competition/submission-template).
-   - Petunjuk untuk mencoba alur utama tersedia dalam README.
+[Organisasi AXIS](https://github.com/axis-competition) &nbsp;&nbsp; [Template karya peserta](https://github.com/axis-competition/submission-template)
 
-3. **🎥 Video Demonstrasi Aplikasi (Maksimal 3 Menit)**
-   - Video memperlihatkan simulasi fitur nyata pada live website.
-   - Menggambarkan alur: identifikasi masalah $\rightarrow$ pengenalan solusi $\rightarrow$ demo fitur unggulan $\rightarrow$ dampak manfaat bagi pengguna.
-   - Diunggah ke YouTube / Google Drive dengan status akses publik atau *unlisted*.
-
----
-
-## 📅 Jadwal Pelaksanaan (Timeline)
-
-<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-timeline-bar.svg?v=2" alt="Timeline Batch 1 AXIS 2026 - Masa Penjurian" width="100%">
-
-<br/>
-
-| No | Tahapan Kegiatan | Rentang Waktu | Status | Deskripsi Pelaksanaan |
-| :-: | :--- | :--- | :---: | :--- |
-| **01** | **Publikasi Lomba Resmi** | 20 November 2026 | ✅ Selesai | Pembukaan sosialisasi kompetisi AXIS 2026 & rilis berkas panduan |
-| **02** | **Pendaftaran Tim *(Diperpanjang)*** | 20 November – 25 Desember 2026 | ✅ Ditutup | 45 tim terdaftar dari 16 perguruan tinggi (5 pulau Nusantara) |
-| **03** | **Pengembangan & Pengumpulan Karya *(Diperpanjang)*** | 20 November – 25 Desember 2026 | ✅ Ditutup | Penyerahan karya (Deadline: 25 Desember 2026, 23.59 WIB) |
-| **04** | **Masa Penilaian** | **26–27 Desember 2026** | 🟡 **Berlangsung** | Evaluasi komprehensif live web, source code, dokumen PDF & video |
-| **05** | **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | ⏳ Mendatang | Pengumuman pemenang pada Acara Puncak perhelatan GALAKSI 2026 |
-
----
-
-## ⚖️ Aspek & Bobot Penilaian
-
-| Aspek Penilaian | Bobot | Indikator Utama Evaluasi Dewan Juri |
-| :--- | :---: | :--- |
-| **Fungsionalitas & Implementasi** | **35%** | Keberhasilan alur utama, respons interaksi, validasi, dan kerapian kode. |
-| **Analisis Kebutuhan & Desain Sistem** | **30%** | Kesesuaian kebutuhan pengguna, alur navigasi, dan rancangan layar. |
-| **UI/UX & Responsivitas Antarmuka** | **20%** | Kemudahan penggunaan (*usability*), konsistensi desain UI, navigasi intuitif, serta adaptasi layout responsif di desktop & mobile. |
-| **Inovasi & Kelayakan Solusi** | **15%** | Orisinalitas nilai tambah, dampak efisiensi nyata pada operasional organisasi/usaha, dan potensi keberlanjutan pengembangan. |
-
----
-
-## 🗂️ Berkas & Sumber Daya Resmi Repositori
-
-- **[index.html](./index.html)**: Kode sumber landing page kompetisi (Akses online di [GitHub Pages](https://axis-competition.github.io/axis-2026/)).
-- **[guidebook.html](./guidebook.html)**: Buku panduan lengkap format web interaktif dan siap cetak PDF (`Ctrl + P`).
-- **[GUIDEBOOK.md](./GUIDEBOOK.md)**: Dokumen buku panduan lengkap format Markdown.
-- **[submission-template](https://github.com/axis-competition/submission-template)**: Repositori template resmi untuk pengumpulan karya peserta.
-
----
-
-## 📞 Kanal Informasi & Kontak Panitia
-
-Jika Anda membutuhkan informasi lebih lanjut mengenai teknis atau regulasi kompetisi, silakan menghubungi:
-- **WhatsApp Narahubung**: [**+62 851-8107-9659**](https://wa.me/6285181079659)
-- **Email / Media Sosial**: Terkoneksi dengan kanal informasi resmi panitia **GALAKSI 2026**
-- **Penyelenggara**: Panitia Pelaksana AXIS 2026 - *Frontend Development Competition*
+Email resmi: [axis@server-si.tech](mailto:axis@server-si.tech)
 
 ---
 
 <div align="center">
-  <p>© 2026 Application eXcellence in Information Systems ( AXIS )</p>
+  <sub>© 2026 AXIS. Application eXcellence in Information Systems.</sub>
 </div>
