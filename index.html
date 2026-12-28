@@ -903,6 +903,48 @@
     @media(max-width:760px) { .podium-grid { grid-template-columns:minmax(0,420px); } .podium-card { padding:1.5rem 1.3rem; } .podium-team,.podium-university,.podium-category { min-height:0; } .podium-team { margin-bottom:.6rem; } .podium-project p:not(.podium-category) { max-width:36ch; } }
     @media(max-width:680px) { .jury-copy { min-height:125px; } }
     @media(max-width:420px) { .jury-grid > .jury-card { flex-basis:100%; } .jury-copy { min-height:0; padding:1.1rem .9rem; } .jury-role { font-size:1rem; } }
+  
+    /* Judging transparency */
+    #transparansi { scroll-margin-top:1rem; }
+    .axis-audit-stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem; margin:0 auto 1.1rem; }
+    .axis-audit-stats > div { padding:1.05rem .55rem; border:1px solid var(--border); border-radius:14px; text-align:center; background:#111; }
+    .axis-audit-stats strong { display:block; font:700 clamp(1.6rem,4vw,2.1rem)/1.1 var(--font-display); }
+    .axis-audit-stats span { display:block; margin-top:.4rem; color:var(--g4); font-size:.76rem; }
+    .axis-audit-panel { background:linear-gradient(155deg,#151515,#090909); border:1px solid var(--border); border-radius:16px; padding:1.4rem; margin-bottom:1rem; }
+    .axis-audit-panel h3,.axis-audit-contact h3 { font:700 1.3rem/1.3 var(--font-display); text-align:left; margin:0 0 .65rem; }
+    .axis-audit-description,.axis-audit-note p,.axis-audit-contact p { color:var(--g3); font-size:.86rem; line-height:1.7; margin:0 0 1rem; }
+    .axis-rubric-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+    .axis-rubric-grid article { border:1px solid var(--border); border-radius:10px; background:#101010; padding:1rem; }
+    .axis-rubric-grid strong { font:700 1.55rem/1 var(--font-display); display:block; margin-bottom:.65rem; }
+    .axis-rubric-grid h4,.axis-audit-note h4 { font:600 .95rem/1.4 var(--font-display); margin:0 0 .45rem; }
+    .axis-rubric-grid p { font-size:.79rem; line-height:1.65; color:var(--g4); margin:0; }
+    .axis-audit-footnote { color:var(--g4); font-size:.77rem; line-height:1.65; margin:1rem 0 0; }
+    .axis-audit-footnote a { color:var(--g2); }
+    .axis-table-wrap { overflow:auto; border:1px solid var(--border); border-radius:10px; }
+    .axis-table-wrap:focus-visible,.axis-score-details summary:focus-visible { outline:2px solid var(--g2); outline-offset:3px; }
+    .axis-audit-table { width:100%; border-collapse:collapse; text-align:left; font-size:.83rem; table-layout:auto; }
+    .axis-audit-table caption { text-align:left; color:var(--g4); font-size:.73rem; padding:.65rem .85rem; background:#101010; }
+    .axis-audit-table thead th { text-align:left; position:sticky; top:0; z-index:2; background:#252525; color:var(--g2); font-size:.72rem; font-weight:600; }
+    .axis-audit-table th,.axis-audit-table td { padding:.65rem .85rem; border-bottom:1px solid var(--border); }
+    .axis-audit-table tbody th { font-weight:500; overflow-wrap:anywhere; color:var(--g2); }
+    .axis-audit-table tr:last-child>* { border-bottom:0; }
+    .axis-audit-table tbody tr:nth-child(even) { background:rgba(255,255,255,.025); }
+    .axis-audit-table tbody tr:hover { background:rgba(255,255,255,.045); }
+    .axis-votes td:last-child { color:var(--g3); }
+    .axis-vote-count { display:flex; align-items:center; gap:.6rem; font-family:var(--font-mono); }
+    .axis-vote-track { display:block; width:clamp(36px,9vw,85px); height:5px; border-radius:4px; background:#303030; overflow:hidden; }
+    .axis-vote-track span { display:block; height:100%; background:#d4d4d4; }
+    .axis-audit-note { border-top:1px solid var(--border); margin-top:1.15rem; padding-top:1rem; }
+    .axis-audit-note p:last-child { margin-bottom:0; }
+    .axis-score-details summary { cursor:pointer; display:flex; align-items:center; justify-content:space-between; list-style:none; font-size:.85rem; font-weight:600; padding:.75rem .1rem; }
+    .axis-score-details summary::-webkit-details-marker { display:none; }
+    .axis-score-details[open] summary .material-symbols-rounded { transform:rotate(180deg); }
+    .axis-scroll-scores { max-height:460px; scrollbar-color:#666 #111; }
+    .axis-scores td:first-child,.axis-scores td:last-child { font-family:var(--font-mono); font-variant-numeric:tabular-nums; text-align:right; white-space:nowrap; }
+    .axis-scores thead th:first-child,.axis-scores thead th:last-child { text-align:right; }
+    .axis-audit-contact { text-align:center; padding:1.2rem; border:1px solid var(--border); border-radius:16px; }
+    .axis-audit-contact h3 { text-align:center; }
+    @media(max-width:640px) { .axis-audit-stats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; } .axis-audit-panel { padding:1rem .8rem; } .axis-rubric-grid { grid-template-columns:1fr; } .axis-audit-table th,.axis-audit-table td { padding:.6rem .5rem; } .axis-audit-table { font-size:.76rem; } .axis-audit-table thead th { font-size:.68rem; } .axis-vote-track { display:none; } .axis-audit-description,.axis-audit-note p { font-size:.82rem; } }
   </style>
 </head>
 <body>
@@ -937,6 +979,7 @@
       </div>
       <div class="hero-buttons">
         <a href="#pengumuman" class="btn btn-solid"><span class="material-symbols-rounded" aria-hidden="true">emoji_events</span> Lihat Pemenang</a>
+        <a href="#transparansi" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">analytics</span> Transparansi Penjurian</a>
         <a href="#dewan-juri" class="btn btn-ghost"><span class="material-symbols-rounded" aria-hidden="true">groups</span> Dewan Juri</a>
         <a href="./guidebook.html" class="btn btn-ghost">
           <span class="material-symbols-rounded">menu_book</span> Baca Guidebook
@@ -976,6 +1019,114 @@
           <div class="podium-project"><p class="podium-category">Organizational Management &amp; Governance</p><h4>Gatra</h4><p>Sistem manajemen operator alat berat untuk absensi, pemeriksaan kondisi alat, pelaporan kerusakan, perizinan, penjadwalan, dan penggajian.</p></div>
           <a class="podium-link" href="https://gatra-app.vercel.app/" target="_blank" rel="noopener noreferrer">Lihat karya <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span></a>
         </article>
+      </div>
+    </section>
+
+
+    <!-- TRANSPARANSI PENJURIAN -->
+    <section class="section" id="transparansi" aria-labelledby="transparency-heading">
+      <h2 class="section-title" id="transparency-heading">Transparansi Penjurian</h2>
+      <p class="section-desc">Rekap proses penilaian dan penetapan pemenang AXIS 2026, Senin, 28 Desember 2026.</p>
+      <div class="axis-audit-stats" aria-label="Ringkasan penjurian">
+        <div><strong>45</strong><span>Tim terdaftar</span></div>
+        <div><strong>42</strong><span>Karya dinilai</span></div>
+        <div><strong>5</strong><span>Dewan juri</span></div>
+        <div><strong>84</strong><span>Penilaian individu</span></div>
+      </div>
+      <div class="axis-audit-panel">
+        <h3>Rubrik penilaian</h3>
+        <p class="axis-audit-description">Setiap karya dinilai secara independen oleh dua juri menggunakan skala 0–100 dan bobot yang sama sesuai guidebook. Nilai awal tim merupakan rata-rata dari dua nilai tertimbang tersebut.</p>
+        <div class="axis-rubric-grid">
+          <article><strong>35%</strong><h4>Fungsionalitas &amp; Implementasi</h4><p>Alur utama, respons interaksi, validasi input, serta kualitas implementasi kode.</p></article>
+          <article><strong>30%</strong><h4>Analisis &amp; Perancangan Sistem</h4><p>Kesesuaian solusi dengan kebutuhan pengguna, alur navigasi, rancangan layar, serta dokumentasi perancangan.</p></article>
+          <article><strong>20%</strong><h4>UI/UX dan Responsivitas</h4><p>Kemudahan penggunaan, konsistensi antarmuka, navigasi, serta adaptasi desktop dan mobile.</p></article>
+          <article><strong>15%</strong><h4>Inovasi, Manfaat &amp; Kelayakan</h4><p>Orisinalitas gagasan, dampak bagi organisasi, potensi adopsi, dan skalabilitas.</p></article>
+        </div>
+        <p class="axis-audit-footnote">Sumber: <a href="./guidebook.html#s7">Guidebook AXIS 2026, Bagian 7</a>.</p>
+      </div>
+      <div class="axis-audit-panel">
+        <h3>Penetapan pemenang dalam pleno</h3>
+        <p class="axis-audit-description">Sesudah penilaian individu, dewan juri melakukan pembahasan lanjutan. Dokumentasi polling pada 28 Desember 2026, pukul 15.01–15.04 WIB, mencatat pilihan lima juri terhadap empat kandidat yang dibahas. Jumlah suara merupakan hasil voting dengan pilihan lebih dari satu, bukan nilai numerik penjurian.</p>
+        <div class="axis-table-wrap" tabindex="0" role="region" aria-label="Hasil voting lanjutan pleno">
+          <table class="axis-audit-table axis-votes">
+            <caption>Hasil voting lanjutan (5 juri berpartisipasi)</caption>
+            <thead><tr><th scope="col">Tim</th><th scope="col">Suara</th><th scope="col">Hasil</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">Izin Serius</th><td><div class="axis-vote-count"><strong>5</strong><span class="axis-vote-track" aria-hidden="true"><span style="width:100%"></span></span></div></td><td>Juara I</td></tr>
+            <tr><th scope="row">Molly Mau Menang</th><td><div class="axis-vote-count"><strong>4</strong><span class="axis-vote-track" aria-hidden="true"><span style="width:80%"></span></span></div></td><td>Juara II</td></tr>
+            <tr><th scope="row">InThisTown</th><td><div class="axis-vote-count"><strong>2</strong><span class="axis-vote-track" aria-hidden="true"><span style="width:40%"></span></span></div></td><td>Juara III</td></tr>
+            <tr><th scope="row">RawrEnterprise</th><td><div class="axis-vote-count"><strong>0</strong><span class="axis-vote-track" aria-hidden="true"><span style="width:0%"></span></span></div></td><td>Kandidat pleno</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="axis-audit-note">
+          <h4>Catatan pembahasan penjurian</h4>
+          <p>Catatan yang disampaikan panitia menyebut kelengkapan laporan analisis dan perancangan, termasuk dokumentasi diagram use case, sebagai pertimbangan pembahasan karya MaisonGrid dari Molly Mau Menang. Hasil voting dan urutan pemenang dicatat secara terpisah dari skor awal. Voting tidak dikonversi ke poin, dan jumlah suara nol tidak berarti sebuah karya didiskualifikasi.</p>
+          <p>Rincian skor dan catatan per aspek setelah pembahasan pleno belum dapat diverifikasi karena gangguan akses sistem penjurian. Rekap berikut mempertahankan nilai awal yang tercatat; tidak ada estimasi atau perubahan angka yang dibuat untuk menyesuaikan urutan pemenang.</p>
+        </div>
+      </div>
+      <div class="axis-audit-panel">
+        <h3>Rekap nilai awal 42 karya</h3>
+        <p class="axis-audit-description"><strong>Sebelum pembahasan pleno.</strong> Snapshot AXIS Command Center, 28 Desember 2026 pukul 14.36 WIB. Tabel ini memperlihatkan peringkat awal berdasarkan rata-rata dua nilai tertimbang, bukan peringkat final pascapleno.</p>
+        <details class="axis-score-details" open>
+          <summary>Lihat rekap lengkap 42 tim <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="axis-table-wrap axis-scroll-scores" tabindex="0" role="region" aria-label="Rekap nilai awal 42 tim">
+            <table class="axis-audit-table axis-scores">
+              <caption>Skor agregat awal (skala 0–100)</caption>
+              <thead><tr><th scope="col">Peringkat awal</th><th scope="col">Nama tim</th><th scope="col">Nilai awal</th></tr></thead>
+              <tbody>
+            <tr><td>1</td><th scope="row">Izin Serius</th><td>93,300</td></tr>
+            <tr><td>2</td><th scope="row">RawrEnterprise</th><td>90,975</td></tr>
+            <tr><td>3</td><th scope="row">InThisTown</th><td>90,625</td></tr>
+            <tr><td>4</td><th scope="row">Bohonpiner</th><td>90,500</td></tr>
+            <tr><td>5</td><th scope="row">Molly Mau Menang</th><td>89,625</td></tr>
+            <tr><td>6</td><th scope="row">Jovan Diego Benedictus Situngkir</th><td>89,300</td></tr>
+            <tr><td>7</td><th scope="row">YoungCC</th><td>88,825</td></tr>
+            <tr><td>8</td><th scope="row">Ahneby</th><td>87,700</td></tr>
+            <tr><td>9</td><th scope="row">Oryphem</th><td>87,525</td></tr>
+            <tr><td>10</td><th scope="row">Main lomba-lombaan</th><td>87,425</td></tr>
+            <tr><td>11</td><th scope="row">HIHU</th><td>86,000</td></tr>
+            <tr><td>12</td><th scope="row">Kopken Jo</th><td>85,650</td></tr>
+            <tr><td>13</td><th scope="row">Halo Claude,Tolong buatkan..</th><td>85,575</td></tr>
+            <tr><td>14</td><th scope="row">Lupa Commit</th><td>85,525</td></tr>
+            <tr><td>15</td><th scope="row">shift</th><td>85,425</td></tr>
+            <tr><td>16</td><th scope="row">STUROTECH</th><td>85,225</td></tr>
+            <tr><td>17</td><th scope="row">24 TO 25</th><td>84,825</td></tr>
+            <tr><td>18</td><th scope="row">pemain bola</th><td>84,775</td></tr>
+            <tr><td>19</td><th scope="row">Shera</th><td>83,850</td></tr>
+            <tr><td>20</td><th scope="row">Orion</th><td>83,650</td></tr>
+            <tr><td>21</td><th scope="row">FAVERA’</th><td>83,025</td></tr>
+            <tr><td>22</td><th scope="row">LIBRAVA</th><td>82,450</td></tr>
+            <tr><td>23</td><th scope="row">Nayara</th><td>82,225</td></tr>
+            <tr><td>24</td><th scope="row">HexaSyntax</th><td>81,525</td></tr>
+            <tr><td>25</td><th scope="row">codevibes</th><td>81,450</td></tr>
+            <tr><td>26</td><th scope="row">BISMILLAH SIPERA</th><td>81,250</td></tr>
+            <tr><td>27</td><th scope="row">Tiket Konser</th><td>81,075</td></tr>
+            <tr><td>28</td><th scope="row">Tanbesu</th><td>80,875</td></tr>
+            <tr><td>29</td><th scope="row">TIM PWEB 11</th><td>80,150</td></tr>
+            <tr><td>30</td><th scope="row">DUO BATAK</th><td>79,750</td></tr>
+            <tr><td>31</td><th scope="row">Benva</th><td>79,325</td></tr>
+            <tr><td>32</td><th scope="row">ASURA</th><td>78,350</td></tr>
+            <tr><td>33</td><th scope="row">kel. 10</th><td>77,475</td></tr>
+            <tr><td>34</td><th scope="row">selamat kkn endeye</th><td>76,350</td></tr>
+            <tr><td>35</td><th scope="row">Tambal ban</th><td>75,575</td></tr>
+            <tr><td>36</td><th scope="row">DONUTIFY</th><td>73,975</td></tr>
+            <tr><td>37</td><th scope="row">Courtbooking</th><td>73,575</td></tr>
+            <tr><td>38</td><th scope="row">Pretty Tough</th><td>72,950</td></tr>
+            <tr><td>39</td><th scope="row">Kafe Kopi ND</th><td>70,125</td></tr>
+            <tr><td>40</td><th scope="row">Caniday Team</th><td>69,875</td></tr>
+            <tr><td>41</td><th scope="row">AZUL</th><td>69,025</td></tr>
+            <tr><td>42</td><th scope="row">ELZORA</th><td>59,500</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <p class="axis-audit-footnote">Dari 45 tim terdaftar, 43 tim diketahui mengumpulkan karya. Sebanyak 42 masuk dalam penjurian; dua tidak ditemukan pengumpulan karya dan satu tidak masuk katalog penjurian karena kendala validasi tautan demo. Rekap ini menampilkan karya yang memperoleh penilaian.</p>
+      </div>
+      <div class="axis-audit-contact">
+        <h3>Klarifikasi hasil penilaian</h3>
+        <p>Peserta dapat menghubungi panitia melalui kanal resmi untuk meminta penjelasan penilaian karyanya. Sertakan nama tim dan pertanyaan spesifik.</p>
+        <a class="btn btn-ghost" href="mailto:axis@server-si.tech"><span class="material-symbols-rounded" aria-hidden="true">mail</span> Email Panitia</a>
       </div>
     </section>
 
