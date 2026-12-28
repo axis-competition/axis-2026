@@ -992,6 +992,10 @@
       .axis-leaderboard .axis-scores tbody td,.axis-leaderboard .axis-scores tbody th { padding:.8rem .45rem; }
       .axis-leaderboard-footer { gap:.5rem; }
     }
+
+    .axis-film-play-prompt { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); display:inline-flex; align-items:center; gap:.55rem; max-width:90%; padding:.75rem 1rem; white-space:nowrap; background:rgba(15,15,15,.92); color:#fff; border:1px solid #888; border-radius:10px; font:600 .85rem var(--font-body); cursor:pointer; }
+    .axis-film-play-prompt[hidden] { display:none; }
+    .axis-film-play-prompt:hover,.axis-film-play-prompt:focus-visible { background:#fff; color:#111; }
   </style>
 </head>
 <body>
@@ -1075,7 +1079,8 @@
       <p class="section-desc">Kilasan perjalanan kompetisi, proses penjurian, dan pengumuman pemenang AXIS 2026.</p>
       <div class="axis-film">
         <div class="axis-film-player">
-          <video id="axis-documentation-video" controls muted playsinline preload="metadata" aria-label="Video dokumentasi resmi AXIS 2026"><source src="./assets/videos/axis-2026-documentation.mp4" type="video/mp4">Browser Anda tidak mendukung pemutaran video.</video>
+          <video id="axis-documentation-video" controls playsinline preload="metadata" aria-label="Video dokumentasi resmi AXIS 2026"><source src="./assets/videos/axis-2026-documentation.mp4" type="video/mp4">Browser Anda tidak mendukung pemutaran video.</video>
+          <button class="axis-film-play-prompt" id="axis-film-play-prompt" type="button" hidden><span class="material-symbols-rounded" aria-hidden="true">play_circle</span> Putar video dengan suara</button>
         </div>
       </div>
     </section>
@@ -1563,19 +1568,27 @@
   </footer>
 
   <script>
-    // Start the ceremony film once its player is in view.
+    // Attempt audible autoplay when visible. A gesture is required on some browsers.
     (function(){
       const video = document.getElementById('axis-documentation-video');
-      if (!video) return;
-      let started = false;
+      const prompt = document.getElementById('axis-film-play-prompt');
+      if (!video || !prompt) return;
+      let hasPlayed = false;
+      let observer;
       function start() {
-        if (started) return;
-        started = true;
-        video.muted = true;
-        video.play().catch(function(){ /* Native controls remain available. */ });
+        if (hasPlayed) return;
+        video.play().then(function(){prompt.hidden=true;}).catch(function(){if(!hasPlayed) prompt.hidden=false;});
       }
+      video.addEventListener('play',function(){
+        hasPlayed=true;
+        prompt.hidden=true;
+        if(observer) observer.disconnect();
+      });
+      prompt.addEventListener('click',start);
+      const link=document.querySelector('.hero-buttons a[href="#dokumentasi"]');
+      if(link) link.addEventListener('click',start);
       if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(function(entries){
+        observer = new IntersectionObserver(function(entries){
           if (entries.some(function(entry){ return entry.isIntersecting; })) {
             observer.disconnect();
             start();
