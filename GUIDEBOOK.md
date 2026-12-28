@@ -22,7 +22,7 @@
 
 [📝 **Formulir Pendaftaran**](https://forms.gle/5QWPv4pqVaXKXz3i7) &nbsp;•&nbsp; 
 [📤 **Formulir Pengumpulan Karya**](https://forms.gle/z6LmuzqaYRqVUZaNA) &nbsp;•&nbsp; 
-[💬 **WhatsApp Panitia**](https://wa.me/6285181079659) &nbsp;•&nbsp; 
+[**Email Panitia**](mailto:axis@server-si.tech) &nbsp;•&nbsp; 
 [🖨️ **Versi Cetak PDF / Web**](./guidebook.html)
 
 ---
@@ -209,7 +209,7 @@ Setiap tim wajib mengumpulkan **3 (tiga) komponen luaran utama**:
 | **Biaya Pendaftaran** | **Rp50.000,-** per tim |
 | **Formulir Pendaftaran** | [https://forms.gle/5QWPv4pqVaXKXz3i7](https://forms.gle/5QWPv4pqVaXKXz3i7) |
 | **Formulir Pengumpulan** | [https://forms.gle/z6LmuzqaYRqVUZaNA](https://forms.gle/z6LmuzqaYRqVUZaNA) |
-| **WhatsApp Panitia** | [+62 851-8107-9659](https://wa.me/6285181079659) |
+| **Email Panitia** | [axis@server-si.tech](mailto:axis@server-si.tech) |
 | **Kanal Informasi** | Rangkaian Kegiatan **GALAKSI 2026** |
 
 ### 6.2 Tahapan dan Jadwal Kegiatan (Timeline)
