@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>AXIS 2026 - Pemenang Frontend Development Competition</title>
-  <meta name="description" content="Hasil AXIS 2026 Frontend Development Competition: Izin Serius, Molly Mau Menang, dan InThisTown. Kenali karya pemenang serta dewan juri.">
+  <meta name="description" content="Hasil AXIS 2026 Frontend Development Competition, bagian dari GALAKSI 2026 yang diselenggarakan HIMASI UIN Suska Riau. Kenali karya pemenang serta dewan juri.">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,6 +102,22 @@
       color: var(--g5);
       font-style: italic;
       margin-bottom: 2.5rem;
+    }
+
+    /* ===== ORGANIZER IDENTITY ===== */
+    .organizer-identity { max-width: 710px; margin: 0 auto 2.5rem; text-align: center; }
+    .organizer-label { font-family: var(--font-display); font-size: .75rem; font-weight: 600; color: var(--g4); letter-spacing: .07em; text-transform: uppercase; margin-bottom: .75rem; }
+    .organizer-logos { display: grid; grid-template-columns: 1fr 1fr 1.6fr; align-items: center; gap: clamp(.7rem, 3vw, 1.5rem); width: min(100%, 400px); margin: 0 auto 1rem; background: #fff; border-radius: 12px; padding: .9rem 1.1rem; }
+    .organizer-logo { display: flex; align-items: center; justify-content: center; min-width: 0; height: 65px; }
+    .organizer-logo img { display: block; max-width: 100%; max-height: 65px; width: auto; height: auto; object-fit: contain; }
+    .organizer-logo--event img { width: 100%; max-height: 62px; }
+    .organizer-copy { max-width: 630px; margin: 0 auto; color: var(--g4); font-size: .9rem; line-height: 1.75; text-align: center; }
+    .organizer-copy strong { color: var(--g2); font-weight: 600; }
+    @media (max-width: 420px) {
+      .organizer-logos { padding: .75rem .8rem; gap: .7rem; }
+      .organizer-logo { height: 52px; }
+      .organizer-logo img { max-height: 52px; }
+      .organizer-copy { font-size: .85rem; }
     }
 
     /* THEME BOX */
@@ -1011,6 +1027,17 @@
       <h1 class="hero-title">AXIS 2026</h1>
       <div class="hero-sub">Application eXcellence in Information Systems</div>
       <div class="hero-tagline">"Where Innovation Meets Web Technology"</div>
+
+      <section class="organizer-identity" id="penyelenggara" aria-label="Penyelenggara AXIS 2026">
+        <h2 class="organizer-label">Penyelenggara dan Rangkaian Kegiatan</h2>
+        <div class="organizer-logos">
+          <div class="organizer-logo"><img src="assets/logos/uin-suska.png" alt="Logo UIN Sultan Syarif Kasim Riau" width="227" height="256"></div>
+          <div class="organizer-logo"><img src="assets/logos/himasi.jpg" alt="Logo Himpunan Mahasiswa Sistem Informasi (HIMASI)" width="200" height="192"></div>
+          <div class="organizer-logo organizer-logo--event"><img src="assets/logos/galaksi-2026.webp" alt="Logo GALAKSI 2026" width="620" height="250"></div>
+        </div>
+        <p class="organizer-copy">AXIS 2026 merupakan cabang lomba <strong>Frontend Development Competition</strong> dalam rangkaian Gebyar Akademik, Olahraga, dan Kesenian Sistem Informasi (<strong>GALAKSI 2026</strong>) yang diselenggarakan oleh <strong>Himpunan Mahasiswa Sistem Informasi (HIMASI)</strong>, Program Studi Sistem Informasi, UIN Sultan Syarif Kasim Riau.</p>
+      </section>
+
 
       <div class="theme-card">
         <div class="theme-title">Tema Resmi Kompetisi</div>
