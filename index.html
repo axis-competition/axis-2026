@@ -1046,6 +1046,23 @@
       .axis-leaderboard .axis-scores thead th { padding-inline:.2rem; }
     }
 
+    /* Plenary voting recap: centered table, caption, and cells. */
+    .axis-vote-table-wrap { width:100%; max-width:760px; margin-inline:auto; }
+    .axis-vote-table-wrap .axis-votes { width:100%; table-layout:fixed; text-align:center; }
+    .axis-votes caption { text-align:center; text-wrap:balance; }
+    .axis-votes thead th,.axis-votes tbody th,.axis-votes tbody td { text-align:center; vertical-align:middle; overflow-wrap:anywhere; }
+    .axis-votes thead th:nth-child(1) { width:40%; }
+    .axis-votes thead th:nth-child(2) { width:27%; }
+    .axis-votes thead th:nth-child(3) { width:33%; }
+    .axis-votes .axis-vote-count { justify-content:center; }
+    @media(max-width:640px) {
+      .axis-votes caption { padding:.65rem .45rem; }
+      .axis-votes thead th,.axis-votes tbody th,.axis-votes tbody td { padding:.7rem .4rem; }
+      .axis-votes thead th:nth-child(1) { width:43%; }
+      .axis-votes thead th:nth-child(2) { width:20%; }
+      .axis-votes thead th:nth-child(3) { width:37%; }
+    }
+
     .axis-film-play-prompt { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); display:inline-flex; align-items:center; gap:.55rem; max-width:90%; padding:.75rem 1rem; white-space:nowrap; background:rgba(15,15,15,.92); color:#fff; border:1px solid #888; border-radius:10px; font:600 .85rem var(--font-body); cursor:pointer; }
     .axis-film-play-prompt[hidden] { display:none; }
     .axis-film-play-prompt:hover,.axis-film-play-prompt:focus-visible { background:#fff; color:#111; }
@@ -1178,7 +1195,7 @@
       <div class="axis-audit-panel">
         <h3>Penetapan pemenang dalam pleno</h3>
         <p class="axis-audit-description">Sesudah penilaian individu, dewan juri melakukan pembahasan lanjutan. Dokumentasi polling pada 28 Desember 2026, pukul 15.01 hingga 15.04 WIB, mencatat pilihan lima juri terhadap empat kandidat yang dibahas. Jumlah suara merupakan hasil voting dengan pilihan lebih dari satu, bukan nilai numerik penjurian.</p>
-        <div class="axis-table-wrap" tabindex="0" role="region" aria-label="Hasil voting lanjutan pleno">
+        <div class="axis-table-wrap axis-vote-table-wrap" tabindex="0" role="region" aria-label="Hasil voting lanjutan pleno">
           <table class="axis-audit-table axis-votes">
             <caption>Hasil voting lanjutan (5 juri berpartisipasi)</caption>
             <thead><tr><th scope="col">Tim</th><th scope="col">Suara</th><th scope="col">Hasil</th></tr></thead>
